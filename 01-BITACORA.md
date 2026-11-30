@@ -8,16 +8,15 @@
 ## ESTADO ACTUAL
 
 - **Fase:** 1 — Silueta y manchas negras (la Fase 0 cerró con la línea base de la sesión D01)
-- **Sesiones completadas:** 3 — historia: H01, H02 · dibujo: D01. **El carril de dibujo arrancó.**
+- **Sesiones completadas:** 4 — historia: H01, H02 · dibujo: D01, D02
 - **Numeración:** dos contadores separados desde 2026-11-26. **D** = dibujo (las DW también cuentan como D, porque dejan foto), **H** = historia. Se usa H y no W para no confundir con los códigos `W-xx` del backlog. La sesión de setup no lleva número
-- **Última sesión:** 2026-11-24 (`B-01`, tipo D, tamaño XS)
-- **Concepto más reciente:** Línea base: dibujar sin instrucción y sin borrar
-- **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas. Para arrancar, el bloque gráfico: `B-10` o `B-11`
+- **Última sesión:** 2026-11-30 (`B-11` corta, tipo D, 30 min)
+- **Concepto más reciente:** Silueta de personaje y mancha negra plena con brush pen
+- **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas. Bloque gráfico en curso: siluetas hechas (D02); siguen `B-12` (un dibujo, tres negros) o `B-10` (manchas a lo Mignola)
 - **Biblia:** 443 líneas, secciones 1 a 9 con contenido. Trama, mito de origen, ciclo, clímax coreografiado, sistema de poderes y arcos de los dos protagonistas. Falta el tema, los nombres, los detalles de mundo y el mapa de capítulos
-- **Trofeos:** 3 fotos, todas de la línea base (`D01-…-a/b/c`). Ya hay algo para `B-92` y para los reingresos
+- **Trofeos:** 5 fotos: la línea base (`D01-…-a/b/c`) y las siluetas (`D02-…-a/b`)
 - **Materiales:** completos para Fase 1. Papel (A5 + A4 de 120 g), brush pen, regla recta y Copic 100 Black ✅ — actualizado 2026-09-03
 - **Pendientes abiertos:**
-  - [ ] **Retomar D02 — Siluetas del elenco** (`B-11` corta, 20 min). Quedó armada el 2026-11-26 y se suspendió antes de empezar. Calentamiento con brush pen en el cuarto de arriba; en la mitad del medio, siluetas de 6 cm de el grande, el chico y un ángel; en el cuarto de abajo, la que se lea peor a 9 cm, exagerando una sola cosa. Brush pen Da Vinci (o Copic 100 Black) con cartón debajo
   - [ ] Probar si el brush pen al agua se corre bajo los Copics, y si los 120 g aguantan el marcador (va dentro de `B-02`)
   - [ ] _(opcional)_ Marker paper, solo si `B-02` confirma que el A4 no rinde
 - **Decisiones de historia abiertas** (ninguna bloquea el carril de dibujo, ver `02-BIBLIA.md`):
@@ -45,7 +44,7 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 
 **Fase 1 — bloque gráfico (nuevo, va primero)**
 - `B-10` **Ver como Mignola.** Tomar 3 viñetas de Hellboy y redibujar SOLO las manchas negras, ignorando la línea. Entender dónde decide tapar. _[XS/M]_
-- `B-11` **Siluetas de personaje.** 10 siluetas rellenas de negro, sin detalle interior. Que se reconozcan por forma. _[M]_
+- `B-11` **Siluetas de personaje.** 10 siluetas rellenas de negro, sin detalle interior. Que se reconozcan por forma. _[M]_ — ⚠️ hecho en versión corta en D02 (grande, chico y ángel). Se puede repetir con otro elenco: el mentor, los traidores, un escudero.
 - `B-12` **Un dibujo, tres negros.** Mismo dibujo simple resuelto con 3 distribuciones distintas de mancha negra. Comparar cuál pega más. _[M]_
 
 **Fase 1 — bloque de mano**
@@ -75,6 +74,18 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 ---
 
 ## REGISTRO DE SESIONES
+
+### Sesión D02 — 2026-11-30 — Siluetas del elenco
+- **Tamaño:** 30 min (entre XS y M)
+- **Tipo:** D (solo dibujo)
+- **Días desde la anterior:** 6 → 5 min de repaso de mancha negra antes de avanzar. Se armó el 2026-11-26 y se suspendió antes de empezar; se hizo hoy
+- **Concepto trabajado:** Silueta de personaje (`B-11` corta): que cada uno se reconozca solo por la forma. Mancha negra plena con brush pen. Repaso: mancha negra sobre un objeto
+- **Hecho:** **Repaso:** un objeto de la mesa, con los costados oscuros rellenos de negro. En vez de la sombra proyectada que pedía la consigna, oscureció los planos que quedan sin luz; también es mancha negra, pensada como volumen. **Siluetas:** **el grande**, una masa negra ancha con brazos arriba y pelo en punta; **el chico**, más chico, con gorra y **un globo en la mano**. Los dos se distinguen de un vistazo por tamaño y postura. **El ángel** no entraba en la hoja y lo hizo a página entera en otra: alas, halo de pinchos, cabeza-máscara rellena de negro, armadura de trazos rectos con rodilleras en rombo, una gema en el pecho y una mano en garra. Con eso, la revancha a tamaño grande quedó hecha sobre el ángel. Hubo además un garabato a lápiz de una carita de bicho.
+- **Entregable:** `trofeos/D02-2026-11-30-siluetas-a.jpg` (objeto + grande + chico) y `-b` (ángel a página entera).
+- **Cómo se sintió:** Al terminar dijo "creo que hice todo mal". No era así: las desviaciones fueron de logística, no de dibujo.
+- **Notas para la próxima:** Fortalezas: el **contraste de tamaño** entre los hermanos, el globo como **elemento de silueta** (lee "chico" e inocente al instante) y la cabeza-máscara negra del ángel. El ángel es todo ángulo recto y el grande todo masa redonda: lenguajes de forma distintos. Para ajustar: el ángel quedó **en contorno, sin rellenar**, y al chico le quedó el torso en blanco. La próxima vez rellenar todo para probar si la forma aguanta sola. Rasgos de los ángeles surgidos al dibujar (alas, halo de pinchos, rodilleras en rombo): **los decide Jad**, no están en la biblia. Lo siguiente del bloque gráfico es `B-12` (un dibujo, tres negros), por ejemplo con el ángel. Calentamiento: sin foto.
+
+---
 
 ### Sesión D01 — 2026-11-24 — Línea base
 - **Tamaño:** XS (20 min)
