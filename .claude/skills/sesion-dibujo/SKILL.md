@@ -101,6 +101,7 @@ Reglas duras:
 - Nunca un ejercicio abstracto: si toca practicar cilindros, se practican dibujando algo del mundo de Jad.
 - Priorizar silueta, manchas negras y diseño por sobre el renderizado.
 - **Logística explícita en cada ítem**, calentamiento incluido: herramienta, hoja (nueva o la misma), zona (mitad de arriba, un cuarto, página entera), tamaño aproximado, y si va encima de algo o aparte. Ejemplo: "Hoja nueva del A5. Mano en la mitad de arriba, tamaño real; cara en el cuarto de abajo a la izquierda, del tamaño de una moneda." Jad no tiene que decidir nada de esto.
+- **Personajes de la biblia, con recordatorio.** Si un ítem usa personajes del cómic, nombrarlos como "de tu historia" y recordar en una línea quién es cada uno y el rasgo que importa para el dibujo (por ejemplo: "el grande — el del medio, 18 años, cínico"). Si no, Jad los toma como figuras genéricas.
 
 ## Paso 7 — Cerrar
 
