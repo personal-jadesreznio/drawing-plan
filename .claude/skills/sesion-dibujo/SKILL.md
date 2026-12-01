@@ -96,6 +96,8 @@ Estructura fija:
 - **Un entregable** fotografiable, nombrado explícitamente ("al final tenés que tener X")
 - Si hay carril W: 3 preguntas concretas al final, para responder por chat
 
+**El concepto, con nombre y fuente.** Toda sesión nombra al principio el concepto que se trabaja ("Hoy: espacio negativo") y explica en 3–4 líneas qué es y por qué importa para el cómic. En M o más, **la micro-lección de `00-CONTEXTO.md` §5 es obligatoria**: una fuente concreta y verificada (video con link y timestamp, o una hoja de Etherington), buscada en el momento. Al cerrar, Jad dice en una línea qué se llevó del concepto, y eso va a la bitácora. Si no, la sesión se siente como dibujo libre aunque se esté practicando algo. Esto lo pidió Jad el 2026-12-01.
+
 Reglas duras:
 - Máximo 1 video, idealmente menos de 15 min. Si es largo, dar el timestamp.
 - Nunca un ejercicio abstracto: si toca practicar cilindros, se practican dibujando algo del mundo de Jad.
