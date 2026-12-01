@@ -1,0 +1,40 @@
+# Teoría — el wiki de lo aprendido
+
+Todo lo que se va aprendiendo de dibujo y cómic, explicado para poder repasarlo. Una página por concepto.
+
+**Cómo se usa:** cada vez que una devolución o una sesión larga explica un concepto, Claude crea o amplía su página. Si en alguna página aparece un término que no se entiende, eso es un error del wiki: se pide y se agrega.
+
+## Índice
+
+| Concepto | Estado | Dónde apareció |
+|---|---|---|
+| [Lenguaje de formas](lenguaje-de-formas.md) | 🟡 versión corta | D02, D03 |
+| Silueta legible | ⬜ por explicar | D02, D03 |
+| Figura y fondo / espacio negativo | ⬜ por explicar | D03 |
+| Negro selectivo, o spot blacks | ⬜ por explicar | D03 |
+| Control de línea y presión | ⬜ por explicar | Calentamientos D02, D03 |
+| Contraste dentro de un elenco | ⬜ por explicar | D02, D03 |
+| Proporción y exageración | ⬜ por explicar | — |
+
+**Estados:**
+- ⬜ **Por explicar:** apareció en una sesión, pero todavía no tiene página.
+- 🟡 **Versión corta:** explicado en una devolución; falta estudiarlo a fondo en una sesión larga.
+- ✅ **Estudiado a fondo:** tuvo su sesión larga, con lección, fuente y ejercicio.
+
+Esta tabla es también la lista de **temas para estudiar a fondo**: las sesiones largas eligen de acá, empezando por los ⬜ y los 🟡.
+
+## Plantilla de página
+
+```
+# Nombre del concepto
+
+> Estado: 🟡 / ✅ · Apareció en: Dxx · Última actualización: AAAA-MM-DD
+
+## Qué es
+## Por qué funciona
+## Variantes y matices
+## En mis referencias
+## En mis dibujos          (qué apliqué por instinto, qué me faltó, con link al trofeo)
+## Conceptos vecinos       (con link a su página si existe)
+## Fuentes                 (video con minuto, hoja, libro)
+```

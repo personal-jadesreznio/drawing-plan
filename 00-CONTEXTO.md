@@ -84,6 +84,20 @@ Cada sesión tiene un **tamaño**, elegido según la energía y el tiempo de ese
 En XS: solo pasos 1 y 3 (versión reducida).
 En L: se repiten los pasos 2–4 con distinto foco, o se profundiza el 4.
 
+## 5.a. Cómo se enseña: primero dibujar, después nombrar (pedido de Jad, 2026-12-01)
+
+**Jad nunca estudió dibujo. No se saltea ningún concepto.**
+
+- **Devolución obligatoria después de cada entregable.** Cuando llegan las fotos, Claude separa:
+  1. **Qué aplicaste por instinto**, con el nombre técnico del concepto.
+  2. **Qué faltó aplicar**, también con su nombre.
+  3. **Cómo funciona ese concepto**: qué es, por qué funciona, sus variantes y qué otros conceptos de la misma familia existen.
+- **Nada de observaciones sin concepto.** Decir "quedó amenazante" no alcanza: hay que decir *por qué* (por ejemplo, lenguaje de formas: el triángulo se lee como peligro) y explicarlo. Cada término técnico que aparezca se explica la primera vez.
+- **Dos tipos de sesión según el largo:**
+  - **Cortas (XS, hasta ~30 min) = práctica.** Se dibuja primero, sin teoría previa, y la devolución nombra y explica los conceptos al final.
+  - **Largas (M, L) = estudio a fondo de UN tema.** Lección completa: qué es, cómo funciona, ejemplos de las referencias de Jad y una fuente verificada (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
+- **El wiki de teoría (`teoria/`):** todo concepto explicado queda registrado ahí para que Jad lo pueda repasar, con una página por concepto. Una devolución crea o amplía la página en versión corta (🟡); una sesión larga la completa (✅). El índice de `teoria/README.md` es además la lista de temas para estudiar a fondo.
+
 ## 5.b. Dos carriles: dibujo y escritura
 
 El proyecto avanza en dos carriles paralelos con **roles distintos**.
