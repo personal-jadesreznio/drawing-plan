@@ -96,7 +96,7 @@ En L: se repiten los pasos 2–4 con distinto foco, o se profundiza el 4.
 - **Dos tipos de sesión según el largo:**
   - **Cortas (XS, hasta ~30 min) = práctica.** Se dibuja primero, sin teoría previa, y la devolución nombra y explica los conceptos al final.
   - **Largas (M, L) = estudio a fondo de UN tema.** Lección completa: qué es, cómo funciona, ejemplos de las referencias de Jad y una fuente verificada (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
-- **Temas para estudiar a fondo:** la lista vive en `01-BITACORA.md`. Cada concepto que aparece en una devolución se agrega ahí hasta que se estudie en una sesión larga.
+- **El wiki de teoría (`teoria/`):** todo concepto explicado queda registrado ahí para que Jad lo pueda repasar, con una página por concepto. Una devolución crea o amplía la página en versión corta (🟡); una sesión larga la completa (✅). El índice de `teoria/README.md` es además la lista de temas para estudiar a fondo.
 
 ## 5.b. Dos carriles: dibujo y escritura
 

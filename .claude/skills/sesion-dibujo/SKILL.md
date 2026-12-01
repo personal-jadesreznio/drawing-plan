@@ -98,8 +98,8 @@ Estructura fija:
 
 **Pedagogía: primero dibujar, después nombrar** (ver `00-CONTEXTO.md` §5.a). Jad nunca estudió dibujo: **no saltear conceptos**.
 - **Sesiones cortas (hasta ~30 min) = práctica.** Sin teoría antes. Al recibir las fotos, **devolución** en tres partes: qué aplicó por instinto (con el nombre técnico), qué faltó (con el nombre) y cómo funciona cada concepto (qué es, por qué funciona, variantes y conceptos vecinos). Ninguna observación sin el concepto que la explica.
-- **Sesiones largas (M, L) = estudio a fondo de UN tema** de la lista "Temas para estudiar a fondo" de `01-BITACORA.md`. Lección completa con ejemplos de las referencias de Jad y una fuente verificada buscada en el momento (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
-- Al cerrar, Jad dice en una línea qué se llevó. Va a la bitácora. Cada concepto nuevo que aparezca en una devolución se agrega a la lista de temas.
+- **Sesiones largas (M, L) = estudio a fondo de UN tema** del índice de `teoria/README.md` (primero los ⬜ y los 🟡). Lección completa con ejemplos de las referencias de Jad y una fuente verificada buscada en el momento (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
+- Al cerrar, Jad dice en una línea qué se llevó. Va a la bitácora. **Todo concepto explicado se registra en el wiki `teoria/`**: crear o ampliar su página con la plantilla del README (qué es, por qué funciona, variantes, en mis referencias, en mis dibujos con link al trofeo, vecinos, fuentes) y actualizar el estado en el índice. Va en el mismo commit de la sesión.
 
 Reglas duras:
 - Máximo 1 video, idealmente menos de 15 min. Si es largo, dar el timestamp.

@@ -37,15 +37,7 @@
 
 ## TEMAS PARA ESTUDIAR A FONDO
 
-Conceptos que aparecieron en una devolución y todavía no se estudiaron en una sesión larga. Se tachan cuando se estudian.
-
-- [ ] **Lenguaje de formas** (círculo, cuadrado, triángulo, y cómo se mezclan). Explicado en versión corta al cierre de D03
-- [ ] **Silueta legible** (D02, D03)
-- [ ] **Figura y fondo / espacio negativo** (D03)
-- [ ] **Negro selectivo, o spot blacks** (D03; es el concepto central de Mignola)
-- [ ] **Control de línea y presión** (calentamientos D02, D03)
-- [ ] **Contraste dentro de un elenco** (tamaño, forma, complejidad). Clave para diferenciar al grande del chico
-- [ ] **Proporción y exageración**
+La lista vive en el índice de [`teoria/README.md`](teoria/README.md), con el estado de cada concepto.
 
 ---
 
