@@ -8,15 +8,16 @@
 ## ESTADO ACTUAL
 
 - **Fase:** 1 — Silueta y manchas negras (la Fase 0 cerró con la línea base de la sesión D01)
-- **Sesiones completadas:** 4 — historia: H01, H02 · dibujo: D01, D02
+- **Sesiones completadas:** 5 — historia: H01, H02 · dibujo: D01, D02, D03
 - **Numeración:** dos contadores separados desde 2026-11-26. **D** = dibujo (las DW también cuentan como D, porque dejan foto), **H** = historia. Se usa H y no W para no confundir con los códigos `W-xx` del backlog. La sesión de setup no lleva número
-- **Última sesión:** 2026-11-30 (`B-11` corta, tipo D, 30 min)
-- **Concepto más reciente:** Silueta de personaje y mancha negra plena con brush pen
-- **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas. Bloque gráfico en curso: siluetas genéricas hechas (D02), falta repetirlas con el elenco real; también siguen `B-12` (un dibujo, tres negros) o `B-10` (manchas a lo Mignola)
+- **Última sesión:** 2026-12-01 (`B-12`, tipo D, M de 45 min)
+- **Concepto más reciente:** Distribución de negros: silueta, figura en negativo y negro por planos
+- **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas. Bloque gráfico en curso: siluetas genéricas (D02) y tres negros (D03) hechos. Siguen `B-10` (manchas a lo Mignola) y las siluetas del elenco real, que conviene hacer **después** de `W-11`
 - **Biblia:** 443 líneas, secciones 1 a 9 con contenido. Trama, mito de origen, ciclo, clímax coreografiado, sistema de poderes y arcos de los dos protagonistas. Falta el tema, los nombres, los detalles de mundo y el mapa de capítulos
-- **Trofeos:** 5 fotos: la línea base (`D01-…-a/b/c`) y las siluetas (`D02-…-a/b/c`)
+- **Trofeos:** 7 fotos: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`) y los tres negros (`D03-…-a/b`)
 - **Materiales:** completos para Fase 1. Papel (A5 + A4 de 120 g), brush pen, regla recta y Copic 100 Black ✅ — actualizado 2026-09-03
 - **Pendientes abiertos:**
+  - [ ] **Inconsistencia en la biblia:** la tabla de arcos cruzados dice que el grande parte "a los 10 años"; el resto del documento dice 18. Corregir en la próxima sesión de historia
   - [ ] Probar si el brush pen al agua se corre bajo los Copics, y si los 120 g aguantan el marcador (va dentro de `B-02`)
   - [ ] _(opcional)_ Marker paper, solo si `B-02` confirma que el A4 no rinde
 - **Decisiones de historia abiertas** (ninguna bloquea el carril de dibujo, ver `02-BIBLIA.md`):
@@ -45,7 +46,7 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 **Fase 1 — bloque gráfico (nuevo, va primero)**
 - `B-10` **Ver como Mignola.** Tomar 3 viñetas de Hellboy y redibujar SOLO las manchas negras, ignorando la línea. Entender dónde decide tapar. _[XS/M]_
 - `B-11` **Siluetas de personaje.** 10 siluetas rellenas de negro, sin detalle interior. Que se reconozcan por forma. _[M]_ — ⚠️ hecho en versión corta en D02, con figuras genéricas (hombre grande, nene, ángel). **Repetir con el elenco real:** el grande y el chico (se llevan pocos años, así que diferenciarlos sin tamaño), el hermano ángel, el mentor.
-- `B-12` **Un dibujo, tres negros.** Mismo dibujo simple resuelto con 3 distribuciones distintas de mancha negra. Comparar cuál pega más. _[M]_
+- ~~`B-12` **Un dibujo, tres negros.**~~ ✅ hecho en la sesión D03, con un ángel.
 
 **Fase 1 — bloque de mano**
 - `B-03` **Control de línea sin aburrirse.** Líneas largas y elipses aplicadas a dibujar armas y bastones mágicos. Con el Sharbo X. _[M]_
@@ -65,6 +66,7 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 - `W-08` **Misterio sin confusión.** Tabla de sembrado y cosecha. _[M]_
 - `W-09` **El page turn.** Suspenso usando el giro de página. Específico de cómic. _[M]_
 - `W-10` **Diálogo económico.** En cómic el texto compite con el dibujo. _[M]_
+- `W-11` **Personajes de cero, uno por uno.** Pedido por Jad (2026-12-01): una sesión larga, sin apuro, para construir cada personaje con métodos de armado de personaje de verdad, **nombre incluido** (absorbe `W-04`). Usar las fuentes aprobadas: por ejemplo, las clases de Sanderson sobre personaje. Que entren también las preguntas visuales que quedaron abiertas en D03: qué lleva siempre el grande que el chico nunca lleva, cómo se para cada uno, y si a los ángeles se les ve algo humano. Antes de arrancar, recordar quién es quién: el hermano ángel es el mayor, el grande es el del medio y el chico es el menor. _[L, o una serie de M]_
 
 **Días malos / sin pastilla**
 - `B-90` **Copiar un panel.** Elegir un panel de un manga favorito y copiarlo. Sin teoría. _[XS]_
@@ -74,6 +76,18 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 ---
 
 ## REGISTRO DE SESIONES
+
+### Sesión D03 — 2026-12-01 — Un ángel, tres negros
+- **Tamaño:** M (45 min)
+- **Tipo:** Planeada como DW; quedó D. La parte de historia se pospuso a pedido de Jad (ver `W-11`)
+- **Días desde la anterior:** 1
+- **Concepto trabajado:** Distribución de negros (`B-12`): el mismo ángel en tres viñetas, resuelto como silueta, como figura en negativo (fondo negro) y con negro por planos. Calentamiento de presión con brush pen (fino → grueso) y gotas
+- **Hecho:** Tres viñetas verticales con un ángel de la historia, angular, con máscara de cuernos u orejas, garras y triángulos flotantes como alas. **Silueta** (viñeta derecha): esta vez rellena entera, se lee perfecto solo por forma. **Negativo** (medio): el fondo negro funciona, pero el ángel blanco se pierde entre las líneas internas; el zigzag blanco de la corona es lo más fuerte de la hoja. **Negro por planos** (izquierda): en lugar de la luz de costado que pedía la consigna, Jad puso negro en algunos planos de la armadura y dejó el resto en línea, que es el criterio Mignola de elegir qué tapar. **Jad eligió esta como la más amenazante (✓).** Le puso fecha a la hoja por su cuenta.
+- **Entregable:** `trofeos/D03-2026-12-01-tres-negros-a.jpg` (las tres viñetas) y `-b` (calentamiento).
+- **Cómo se sintió:** —
+- **Notas para la próxima:** La preferencia por el **negro selectivo por planos** es un dato de estilo: seguir por ahí con `B-10` (ver como Mignola). El negativo cuesta porque la figura tenía mucho detalle interno; funciona mejor con formas simples y un borde limpio. Calentamiento: hay más variación de grosor que en D02, sobre todo porque las puntas se afinan; el medio de la línea todavía sale parejo. Las gotas salieron bien. **Historia:** al preguntarle por los hermanos, Jad los tenía corridos: pensaba que los protagonistas eran "el chico y el mediano" y que el grande se convertía en ángel al comienzo. Se le aclaró la convención (hermano ángel = mayor, grande = del medio, chico = menor). No quiso contestar las preguntas visuales a las apuradas: prefiere armar los personajes de cero en una sesión larga con métodos reales. Quedó como `W-11`. Hasta entonces, no proponer siluetas del elenco real.
+
+---
 
 ### Sesión D02 — 2026-11-30 — Siluetas del elenco
 - **Tamaño:** 30 min (entre XS y M)
