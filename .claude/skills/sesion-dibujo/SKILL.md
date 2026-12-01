@@ -96,7 +96,10 @@ Estructura fija:
 - **Un entregable** fotografiable, nombrado explícitamente ("al final tenés que tener X")
 - Si hay carril W: 3 preguntas concretas al final, para responder por chat
 
-**El concepto, con nombre y fuente.** Toda sesión nombra al principio el concepto que se trabaja ("Hoy: espacio negativo") y explica en 3–4 líneas qué es y por qué importa para el cómic. En M o más, **la micro-lección de `00-CONTEXTO.md` §5 es obligatoria**: una fuente concreta y verificada (video con link y timestamp, o una hoja de Etherington), buscada en el momento. Al cerrar, Jad dice en una línea qué se llevó del concepto, y eso va a la bitácora. Si no, la sesión se siente como dibujo libre aunque se esté practicando algo. Esto lo pidió Jad el 2026-12-01.
+**Pedagogía: primero dibujar, después nombrar** (ver `00-CONTEXTO.md` §5.a). Jad nunca estudió dibujo: **no saltear conceptos**.
+- **Sesiones cortas (hasta ~30 min) = práctica.** Sin teoría antes. Al recibir las fotos, **devolución** en tres partes: qué aplicó por instinto (con el nombre técnico), qué faltó (con el nombre) y cómo funciona cada concepto (qué es, por qué funciona, variantes y conceptos vecinos). Ninguna observación sin el concepto que la explica.
+- **Sesiones largas (M, L) = estudio a fondo de UN tema** de la lista "Temas para estudiar a fondo" de `01-BITACORA.md`. Lección completa con ejemplos de las referencias de Jad y una fuente verificada buscada en el momento (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
+- Al cerrar, Jad dice en una línea qué se llevó. Va a la bitácora. Cada concepto nuevo que aparezca en una devolución se agrega a la lista de temas.
 
 Reglas duras:
 - Máximo 1 video, idealmente menos de 15 min. Si es largo, dar el timestamp.
