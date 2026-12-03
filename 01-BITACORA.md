@@ -15,7 +15,8 @@
 - **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas
 - **Cambio de rumbo (2026-12-03, feedback de Jad):** el bloque gráfico (D02 a D04) se adelantó a las bases. **Ahora va la escalera de bases, en orden** (ver backlog), empezando por `B-20` (una luz, tres formas). Lo gráfico vuelve cuando haya bases: el escalón final es `B-13`, la revancha de Mignola. Las siluetas del elenco real siguen esperando a `W-11`
 - **Biblia:** 443 líneas, secciones 1 a 9 con contenido. Trama, mito de origen, ciclo, clímax coreografiado, sistema de poderes y arcos de los dos protagonistas. Falta el tema, los nombres, los detalles de mundo y el mapa de capítulos
-- **Trofeos:** 7 fotos: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`) los tres negros (`D03-…-a/b`) y Mignola (`D04-…-a/b/c/d`)
+- **Stats:** rango general **Hierro III** (calibración inicial, 2026-12-03). Ficha completa en [`03-STATS.md`](03-STATS.md)
+- **Trofeos:** 12 fotos de 4 sesiones: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`) los tres negros (`D03-…-a/b`) y Mignola (`D04-…-a/b/c/d`)
 - **Materiales:** completos para Fase 1. Papel (A5 + A4 de 120 g), brush pen, regla recta y Copic 100 Black ✅ — actualizado 2026-09-03
 - **Pendientes abiertos:**
   - [ ] **Minas para el Sharbo X:** se quedó sin mina el 2026-12-03. El portaminas es casi seguro de 0.5 (puede ser 0.3; revisar el cuerpo). Las minas de repuesto que tiene son 0.7 y no le entran
@@ -113,6 +114,7 @@ _Línea_
 - **Entregable:** `trofeos/D04-2026-12-03-mignola-a.jpg` (calentamiento), `-b` (las tres viñetas de Mignola), `-c` (ángel, primera versión) y `-d` (ángel con el piso, fechado). Las páginas de Hellboy usadas de referencia no se guardan en el repo (son de Mignola).
 - **Cómo se sintió:** A mitad de camino sintió que el ángel le había quedado horrible; después del ajuste vio la diferencia. **Qué se llevó:** que le faltan bases. Lo de Mignola lo resolvió por intuición, pero nadie le enseñó antes cómo armar sombras ni dónde van según la luz, y la anatomía le sale deforme ("los pectorales parecen tetas"). Pidió empezar a menor escala, con ejercicios simples, e ir complejizando
 - **Notas para la próxima:** Wiki: página nueva `teoria/negro-selectivo.md` (✅, falta una fuente verificada) y páginas cortas de `jerarquia-visual` e `iluminacion-coherente` (🟡). Ajuste pendiente en el ángel: los brazos siguen siendo trazos sueltos; unir su sombra con la del torso. No se pudo verificar ningún video desde la sesión (la red no llega a proko.com); la lección se escribió a mano. Para la próxima sesión larga conviene buscar la fuente antes. Calentamiento: la presión mejoró de forma clara respecto de D02 y D03. Se quedó sin mina en el Sharbo y usó lápiz (ver pendientes). **Feedback de Jad al cierre, y lección para Claude:** el bloque gráfico (D02 a D04) le pidió aplicar conceptos a personajes completos sin bases: nunca se practicó la luz sobre formas simples ni la construcción de la figura. Tiene razón. El plan venía priorizando estilo (silueta, manchas, Mignola) porque `00-CONTEXTO.md` §10.a decía "por encima de la anatomía académica", y eso se leyó como saltear las bases. Cambios: regla nueva en `00-CONTEXTO.md` §5.a.1 (de lo simple a lo complejo, los estudios de estilo al final), la Fase 1 ahora incluye luz en formas simples y maniquí básico, y el backlog tiene una **escalera de bases con orden**: `B-20` → `B-04` → `B-21` → `B-30` → `B-31` → `B-32` → `B-13`. **La próxima sesión es `B-20`.**
+- **Stats:** se creó `03-STATS.md` a pedido de Jad: 8 pilares, 33 sub-stats, rangos de Madera IV a Maestro I, y el rango es el menor entre si el concepto está y si se ve bien. Calibración inicial con los 12 trofeos de D01 a D04: **Hierro III** general. Lo más alto: trazo seguro, negro selectivo, silueta y lenguaje de formas (Bronce II). Lo más bajo: Cuerpo: estructura (Madera II).
 
 ---
 
@@ -200,5 +202,6 @@ PLANTILLA — copiar para cada sesión nueva:
 - **Hecho:**
 - **Entregable:**
 - **Cómo se sintió:** (1 línea, honesta)
+- **Stats:** (sesiones D: qué sub-stats cambiaron y por qué evidencia; o "sin cambios")
 - **Notas para la próxima:**
 -->
