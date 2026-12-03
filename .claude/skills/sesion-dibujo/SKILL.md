@@ -78,10 +78,11 @@ De ahí salen el tamaño (XS / M / L) y el tipo (D / W / DW). Por defecto: **DW*
 
 Criterios, en orden:
 1. Lo que corresponde a la fase actual.
-2. Que no repita el ejercicio de la sesión anterior.
-3. **Lo menos cubierto** según el Paso 2b, si entra en el tamaño.
-4. Que encaje en el tamaño elegido.
-5. Que use material que Jad efectivamente tenga.
+2. **Que respete la escalera de bases** (`00-CONTEXTO.md` §5.a.1). En Fase 1 se sigue el orden del backlog: un ejercicio que aplica un concepto a una figura o un personaje solo va si ese concepto ya se practicó en formas simples. Si falta una base, va la base. Le gana a "lo menos cubierto".
+3. Que no repita el ejercicio de la sesión anterior.
+4. **Lo menos cubierto** según el Paso 2b, si entra en el tamaño.
+5. Que encaje en el tamaño elegido.
+6. Que use material que Jad efectivamente tenga.
 
 Si la energía está baja, ir directo a las sesiones `B-90`+ (días malos).
 
@@ -98,13 +99,13 @@ Estructura fija:
 
 **Pedagogía: primero dibujar, después nombrar** (ver `00-CONTEXTO.md` §5.a). Jad nunca estudió dibujo: **no saltear conceptos**.
 - **Sesiones cortas (hasta ~30 min) = práctica.** Sin teoría antes. Al recibir las fotos, **devolución** en tres partes: qué aplicó por instinto (con el nombre técnico), qué faltó (con el nombre) y cómo funciona cada concepto (qué es, por qué funciona, variantes y conceptos vecinos). Ninguna observación sin el concepto que la explica.
-- **Sesiones largas (M, L) = estudio a fondo de UN tema** del índice de `teoria/README.md` (primero los ⬜ y los 🟡). Lección completa con ejemplos de las referencias de Jad y una fuente verificada buscada en el momento (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
+- **Sesiones largas (M, L) = estudio a fondo de UN tema**, el siguiente escalón de la escalera de bases (el índice de `teoria/README.md` lista los temas). Lección completa con ejemplos de las referencias de Jad y una fuente verificada buscada en el momento (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
 - Al cerrar, Jad dice en una línea qué se llevó. Va a la bitácora. **Todo concepto explicado se registra en el wiki `teoria/`**: crear o ampliar su página con la plantilla del README (qué es, por qué funciona, variantes, en mis referencias, en mis dibujos con link al trofeo, vecinos, fuentes) y actualizar el estado en el índice. Va en el mismo commit de la sesión.
 
 Reglas duras:
 - Máximo 1 video, idealmente menos de 15 min. Si es largo, dar el timestamp.
 - Nunca un ejercicio abstracto: si toca practicar cilindros, se practican dibujando algo del mundo de Jad.
-- Priorizar silueta, manchas negras y diseño por sobre el renderizado.
+- Priorizar silueta, manchas negras y diseño por sobre el renderizado, **pero sobre bases**: de lo simple a lo complejo, y los estudios de estilo al final.
 - **Logística explícita en cada ítem**, calentamiento incluido: herramienta, hoja (nueva o la misma), zona (mitad de arriba, un cuarto, página entera), tamaño aproximado, y si va encima de algo o aparte. Ejemplo: "Hoja nueva del A5. Mano en la mitad de arriba, tamaño real; cara en el cuarto de abajo a la izquierda, del tamaño de una moneda." Jad no tiene que decidir nada de esto.
 - **Personajes de la biblia, con recordatorio.** Si un ítem usa personajes del cómic, nombrarlos como "de tu historia" y recordar en una línea quién es cada uno y el rasgo que importa para el dibujo (por ejemplo: "el grande — el del medio, 18 años, cínico"). Si no, Jad los toma como figuras genéricas.
 

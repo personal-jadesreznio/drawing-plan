@@ -12,7 +12,8 @@
 - **Numeración:** dos contadores separados desde 2026-11-26. **D** = dibujo (las DW también cuentan como D, porque dejan foto), **H** = historia. Se usa H y no W para no confundir con los códigos `W-xx` del backlog. La sesión de setup no lleva número
 - **Última sesión:** 2026-12-03 (`B-10`, tipo D, M de 45 min)
 - **Concepto más reciente:** Negro selectivo, estudiado a fondo: agrupar, bordes perdidos, color local; más jerarquía visual e iluminación coherente
-- **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas. Bloque gráfico en curso: siluetas genéricas (D02), tres negros (D03) y Mignola (D04) hechos. Faltan las siluetas del elenco real (**después** de `W-11`) y la **tira de 4 viñetas** (`B-07`). El **bloque de mano** (`B-03` a `B-06`) todavía no se tocó
+- **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas
+- **Cambio de rumbo (2026-12-03, feedback de Jad):** el bloque gráfico (D02 a D04) se adelantó a las bases. **Ahora va la escalera de bases, en orden** (ver backlog), empezando por `B-20` (una luz, tres formas). Lo gráfico vuelve cuando haya bases: el escalón final es `B-13`, la revancha de Mignola. Las siluetas del elenco real siguen esperando a `W-11`
 - **Biblia:** 443 líneas, secciones 1 a 9 con contenido. Trama, mito de origen, ciclo, clímax coreografiado, sistema de poderes y arcos de los dos protagonistas. Falta el tema, los nombres, los detalles de mundo y el mapa de capítulos
 - **Trofeos:** 7 fotos: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`) los tres negros (`D03-…-a/b`) y Mignola (`D04-…-a/b/c/d`)
 - **Materiales:** completos para Fase 1. Papel (A5 + A4 de 120 g), brush pen, regla recta y Copic 100 Black ✅ — actualizado 2026-09-03
@@ -50,16 +51,35 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 - ~~`B-01` **Línea base.**~~ ✅ hecho en la sesión D01.
 - `B-02` **Calibración de materiales.** Probar cada herramienta 5 min: portaminas, brush pen, Copics, iPad. Una hoja de muestras. Incluir el test de traspaso: brush pen al agua debajo de Copic, y Copic sobre el A4 de 120 g. Decidir cuál es el material por defecto. _[M]_
 
-**Fase 1 — bloque gráfico (nuevo, va primero)**
-- ~~`B-10` **Ver como Mignola.**~~ ✅ hecho en la sesión D04.
+**Fase 1 — escalera de bases (va primero, en este orden)**
+
+Pedido de Jad (2026-12-03): empezar por lo simple e ir complejizando, porque le faltan bases (ver `00-CONTEXTO.md` §5.a.1). Esta lista **sí tiene orden**: se sube de a un escalón. Se puede saltar uno solo si la devolución muestra que ya está. Cada escalón es candidato a sesión larga, con su lección a fondo.
+
+_Luz y sombra_
+1. `B-20` **Una luz, tres formas.** Objetos reales de la mesa con forma de esfera, caja y cilindro (una naranja, un libro, una taza), con una sola luz de costado (velador o linterna del celular). Aprender dónde va la luz, dónde la sombra propia, el terminador y la sombra proyectada. Primero mirando, después resuelto en negro plano. _[M]_
+2. `B-04` **Cajas y cilindros = criaturas, con luz.** Un bicho de fantasía armado con formas simples, iluminado de un costado, y las sombras en negro plano. _[M]_
+3. `B-21` **La cabeza como volumen.** La cabeza como esfera más caja, girada en distintas direcciones, y la luz desde cuatro lados distintos. Prepara para `B-05`. _[M]_
+
+_Figura_
+
+4. `B-30` **Proporciones y maniquí de palitos.** Cuántas cabezas mide un cuerpo y dónde caen los hombros, la cadera, las rodillas y los codos. Figuras de palitos en poses de la historia. _[M]_
+5. `B-31` **Maniquí de volúmenes: el torso.** Tórax y pelvis como dos masas, brazos y piernas como cilindros. El pecho como **placa**: el arreglo de los pectorales que "parecen tetas" (D04). _[M]_
+6. `B-32` **Maniquí con luz.** Juntar las dos escaleras: una figura de volúmenes con una sola luz, sombras en negro plano. _[M]_
+7. `B-13` **Revancha Mignola.** El mismo ángel de D04, ahora construido sobre un maniquí y con la luz razonada. Comparar con `D04-…-c` y `-d`. _[M]_
+
+_Caras (después de `B-21`)_
+- `B-05` **Caras simples.** Método de construcción de Mark Crilley. 6 caras chicas. _[M]_
+- `B-06` **Expresiones.** Las mismas 6 caras con 6 emociones distintas. _[XS/M]_
+
+_Línea_
+- `B-03` **Control de línea sin aburrirse.** Líneas largas y elipses aplicadas a dibujar armas y bastones mágicos. Con el Sharbo X. _[M]_ — puede ir repartido en los calentamientos.
+
+**Fase 1 — bloque gráfico (adelantado; se retoma sobre las bases)**
+- ~~`B-10` **Ver como Mignola.**~~ ✅ hecho en la sesión D04. Se adelantó a las bases: la revancha es `B-13`.
 - `B-11` **Siluetas de personaje.** 10 siluetas rellenas de negro, sin detalle interior. Que se reconozcan por forma. _[M]_ — ⚠️ hecho en versión corta en D02, con figuras genéricas (hombre grande, nene, ángel). **Repetir con el elenco real:** el grande y el chico (se llevan pocos años, así que diferenciarlos sin tamaño), el hermano ángel, el mentor.
 - ~~`B-12` **Un dibujo, tres negros.**~~ ✅ hecho en la sesión D03, con un ángel.
 
-**Fase 1 — bloque de mano**
-- `B-03` **Control de línea sin aburrirse.** Líneas largas y elipses aplicadas a dibujar armas y bastones mágicos. Con el Sharbo X. _[M]_
-- `B-04` **Cajas y cilindros = criaturas.** Formas 3D básicas construyendo un bicho de fantasía. _[M]_
-- `B-05` **Caras simples.** Método de construcción de Mark Crilley. 6 caras chicas. _[M]_
-- `B-06` **Expresiones.** Las mismas 6 caras con 6 emociones distintas. _[XS/M]_
+**Fase 1 — cierre**
 - `B-07` **Primera tira de 4 viñetas.** Chiste simple, stick figures permitidos. _[M]_
 
 **Carril de escritura (W) — corre en paralelo desde el día uno**
@@ -91,8 +111,8 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 - **Concepto trabajado:** **Negro selectivo, o spot blacks** (`B-10`), con lección completa: qué es, por qué funciona y los seis usos (sombra como forma, color local, negro de fondo, agrupar, bordes perdidos, lenguaje de formas en la mancha). Ejercicio: copiar solo los negros de 3 viñetas de Hellboy y aplicarlo a un ángel propio. Aparecieron en la devolución: **jerarquía visual**, **iluminación coherente** y la separación tinta/color
 - **Hecho:** Calentamiento con presión que ya muestra variación clara, líneas en huso y 3 manchas de un tirón. Tres viñetas de Mignola reducidas a manchas: la cabeza de Hellboy, dos fantasmas con calavera (se leen sin las capuchas) y Hellboy caminando, con el abrigo fundido en la roca, la mejor de las tres. Un ángel con luz desde arriba a la derecha. **Primera versión:** el negro quedó en unos quince trazos del mismo peso y se veía ruidosa (Jad: "siento que me quedó horrible"), aunque la luz era coherente y había borde perdido del lado de la luz. **Segunda versión:** en vez del fondo de la esquina, Jad le agregó un **piso negro** donde se funden las piernas, transfiriendo lo que copió de Mignola. La figura ganó ancla y jerarquía.
 - **Entregable:** `trofeos/D04-2026-12-03-mignola-a.jpg` (calentamiento), `-b` (las tres viñetas de Mignola), `-c` (ángel, primera versión) y `-d` (ángel con el piso, fechado). Las páginas de Hellboy usadas de referencia no se guardan en el repo (son de Mignola).
-- **Cómo se sintió:** A mitad de camino sintió que el ángel le había quedado horrible; después del ajuste vio la diferencia. **Qué se llevó:** _pendiente, se lo pidió al cerrar_
-- **Notas para la próxima:** Wiki: página nueva `teoria/negro-selectivo.md` (✅, falta una fuente verificada) y páginas cortas de `jerarquia-visual` e `iluminacion-coherente` (🟡). Ajuste pendiente en el ángel: los brazos siguen siendo trazos sueltos; unir su sombra con la del torso. No se pudo verificar ningún video desde la sesión (la red no llega a proko.com); la lección se escribió a mano. Para la próxima sesión larga conviene buscar la fuente antes. Calentamiento: la presión mejoró de forma clara respecto de D02 y D03. Se quedó sin mina en el Sharbo y usó lápiz (ver pendientes).
+- **Cómo se sintió:** A mitad de camino sintió que el ángel le había quedado horrible; después del ajuste vio la diferencia. **Qué se llevó:** que le faltan bases. Lo de Mignola lo resolvió por intuición, pero nadie le enseñó antes cómo armar sombras ni dónde van según la luz, y la anatomía le sale deforme ("los pectorales parecen tetas"). Pidió empezar a menor escala, con ejercicios simples, e ir complejizando
+- **Notas para la próxima:** Wiki: página nueva `teoria/negro-selectivo.md` (✅, falta una fuente verificada) y páginas cortas de `jerarquia-visual` e `iluminacion-coherente` (🟡). Ajuste pendiente en el ángel: los brazos siguen siendo trazos sueltos; unir su sombra con la del torso. No se pudo verificar ningún video desde la sesión (la red no llega a proko.com); la lección se escribió a mano. Para la próxima sesión larga conviene buscar la fuente antes. Calentamiento: la presión mejoró de forma clara respecto de D02 y D03. Se quedó sin mina en el Sharbo y usó lápiz (ver pendientes). **Feedback de Jad al cierre, y lección para Claude:** el bloque gráfico (D02 a D04) le pidió aplicar conceptos a personajes completos sin bases: nunca se practicó la luz sobre formas simples ni la construcción de la figura. Tiene razón. El plan venía priorizando estilo (silueta, manchas, Mignola) porque `00-CONTEXTO.md` §10.a decía "por encima de la anatomía académica", y eso se leyó como saltear las bases. Cambios: regla nueva en `00-CONTEXTO.md` §5.a.1 (de lo simple a lo complejo, los estudios de estilo al final), la Fase 1 ahora incluye luz en formas simples y maniquí básico, y el backlog tiene una **escalera de bases con orden**: `B-20` → `B-04` → `B-21` → `B-30` → `B-31` → `B-32` → `B-13`. **La próxima sesión es `B-20`.**
 
 ---
 
