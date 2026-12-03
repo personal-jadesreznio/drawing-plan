@@ -8,11 +8,13 @@ Todo lo que se va aprendiendo de dibujo y cómic, explicado para poder repasarlo
 
 | Concepto | Estado | Dónde apareció |
 |---|---|---|
-| [Lenguaje de formas](lenguaje-de-formas.md) | 🟡 versión corta | D02, D03 |
+| [Lenguaje de formas](lenguaje-de-formas.md) | 🟡 versión corta | D02, D03, D04 |
 | Silueta legible | ⬜ por explicar | D02, D03 |
 | Figura y fondo / espacio negativo | ⬜ por explicar | D03 |
-| Negro selectivo, o spot blacks | ⬜ por explicar | D03 |
-| Control de línea y presión | ⬜ por explicar | Calentamientos D02, D03 |
+| [Negro selectivo, o spot blacks](negro-selectivo.md) | ✅ estudiado a fondo (falta una fuente verificada) | D03, D04 |
+| [Jerarquía visual](jerarquia-visual.md) | 🟡 versión corta | D04 |
+| [Iluminación coherente](iluminacion-coherente.md) | 🟡 versión corta | D04 |
+| Control de línea y presión | ⬜ por explicar | Calentamientos D02, D03, D04 |
 | Contraste dentro de un elenco | ⬜ por explicar | D02, D03 |
 | Proporción y exageración | ⬜ por explicar | — |
 

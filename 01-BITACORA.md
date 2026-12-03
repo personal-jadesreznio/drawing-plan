@@ -8,15 +8,16 @@
 ## ESTADO ACTUAL
 
 - **Fase:** 1 — Silueta y manchas negras (la Fase 0 cerró con la línea base de la sesión D01)
-- **Sesiones completadas:** 5 — historia: H01, H02 · dibujo: D01, D02, D03
+- **Sesiones completadas:** 6 — historia: H01, H02 · dibujo: D01, D02, D03, D04
 - **Numeración:** dos contadores separados desde 2026-11-26. **D** = dibujo (las DW también cuentan como D, porque dejan foto), **H** = historia. Se usa H y no W para no confundir con los códigos `W-xx` del backlog. La sesión de setup no lleva número
-- **Última sesión:** 2026-12-01 (`B-12`, tipo D, M de 45 min)
-- **Concepto más reciente:** Distribución de negros: silueta, figura en negativo y negro por planos
-- **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas. Bloque gráfico en curso: siluetas genéricas (D02) y tres negros (D03) hechos. Siguen `B-10` (manchas a lo Mignola) y las siluetas del elenco real, que conviene hacer **después** de `W-11`
+- **Última sesión:** 2026-12-03 (`B-10`, tipo D, M de 45 min)
+- **Concepto más reciente:** Negro selectivo, estudiado a fondo: agrupar, bordes perdidos, color local; más jerarquía visual e iluminación coherente
+- **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas. Bloque gráfico en curso: siluetas genéricas (D02), tres negros (D03) y Mignola (D04) hechos. Faltan las siluetas del elenco real (**después** de `W-11`) y la **tira de 4 viñetas** (`B-07`). El **bloque de mano** (`B-03` a `B-06`) todavía no se tocó
 - **Biblia:** 443 líneas, secciones 1 a 9 con contenido. Trama, mito de origen, ciclo, clímax coreografiado, sistema de poderes y arcos de los dos protagonistas. Falta el tema, los nombres, los detalles de mundo y el mapa de capítulos
-- **Trofeos:** 7 fotos: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`) y los tres negros (`D03-…-a/b`)
+- **Trofeos:** 7 fotos: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`) los tres negros (`D03-…-a/b`) y Mignola (`D04-…-a/b/c/d`)
 - **Materiales:** completos para Fase 1. Papel (A5 + A4 de 120 g), brush pen, regla recta y Copic 100 Black ✅ — actualizado 2026-09-03
 - **Pendientes abiertos:**
+  - [ ] **Minas para el Sharbo X:** se quedó sin mina el 2026-12-03. El portaminas es casi seguro de 0.5 (puede ser 0.3; revisar el cuerpo). Las minas de repuesto que tiene son 0.7 y no le entran
   - [ ] **Inconsistencia en la biblia:** la tabla de arcos cruzados dice que el grande parte "a los 10 años"; el resto del documento dice 18. Corregir en la próxima sesión de historia
   - [ ] Probar si el brush pen al agua se corre bajo los Copics, y si los 120 g aguantan el marcador (va dentro de `B-02`)
   - [ ] _(opcional)_ Marker paper, solo si `B-02` confirma que el A4 no rinde
@@ -50,7 +51,7 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 - `B-02` **Calibración de materiales.** Probar cada herramienta 5 min: portaminas, brush pen, Copics, iPad. Una hoja de muestras. Incluir el test de traspaso: brush pen al agua debajo de Copic, y Copic sobre el A4 de 120 g. Decidir cuál es el material por defecto. _[M]_
 
 **Fase 1 — bloque gráfico (nuevo, va primero)**
-- `B-10` **Ver como Mignola.** Tomar 3 viñetas de Hellboy y redibujar SOLO las manchas negras, ignorando la línea. Entender dónde decide tapar. _[XS/M]_
+- ~~`B-10` **Ver como Mignola.**~~ ✅ hecho en la sesión D04.
 - `B-11` **Siluetas de personaje.** 10 siluetas rellenas de negro, sin detalle interior. Que se reconozcan por forma. _[M]_ — ⚠️ hecho en versión corta en D02, con figuras genéricas (hombre grande, nene, ángel). **Repetir con el elenco real:** el grande y el chico (se llevan pocos años, así que diferenciarlos sin tamaño), el hermano ángel, el mentor.
 - ~~`B-12` **Un dibujo, tres negros.**~~ ✅ hecho en la sesión D03, con un ángel.
 
@@ -82,6 +83,18 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 ---
 
 ## REGISTRO DE SESIONES
+
+### Sesión D04 — 2026-12-03 — Ver como Mignola
+- **Tamaño:** M (45 min), sesión larga de estudio a fondo. La primera con el formato nuevo
+- **Tipo:** D (solo dibujo)
+- **Días desde la anterior:** 2
+- **Concepto trabajado:** **Negro selectivo, o spot blacks** (`B-10`), con lección completa: qué es, por qué funciona y los seis usos (sombra como forma, color local, negro de fondo, agrupar, bordes perdidos, lenguaje de formas en la mancha). Ejercicio: copiar solo los negros de 3 viñetas de Hellboy y aplicarlo a un ángel propio. Aparecieron en la devolución: **jerarquía visual**, **iluminación coherente** y la separación tinta/color
+- **Hecho:** Calentamiento con presión que ya muestra variación clara, líneas en huso y 3 manchas de un tirón. Tres viñetas de Mignola reducidas a manchas: la cabeza de Hellboy, dos fantasmas con calavera (se leen sin las capuchas) y Hellboy caminando, con el abrigo fundido en la roca, la mejor de las tres. Un ángel con luz desde arriba a la derecha. **Primera versión:** el negro quedó en unos quince trazos del mismo peso y se veía ruidosa (Jad: "siento que me quedó horrible"), aunque la luz era coherente y había borde perdido del lado de la luz. **Segunda versión:** en vez del fondo de la esquina, Jad le agregó un **piso negro** donde se funden las piernas, transfiriendo lo que copió de Mignola. La figura ganó ancla y jerarquía.
+- **Entregable:** `trofeos/D04-2026-12-03-mignola-a.jpg` (calentamiento), `-b` (las tres viñetas de Mignola), `-c` (ángel, primera versión) y `-d` (ángel con el piso, fechado). Las páginas de Hellboy usadas de referencia no se guardan en el repo (son de Mignola).
+- **Cómo se sintió:** A mitad de camino sintió que el ángel le había quedado horrible; después del ajuste vio la diferencia. **Qué se llevó:** _pendiente, se lo pidió al cerrar_
+- **Notas para la próxima:** Wiki: página nueva `teoria/negro-selectivo.md` (✅, falta una fuente verificada) y páginas cortas de `jerarquia-visual` e `iluminacion-coherente` (🟡). Ajuste pendiente en el ángel: los brazos siguen siendo trazos sueltos; unir su sombra con la del torso. No se pudo verificar ningún video desde la sesión (la red no llega a proko.com); la lección se escribió a mano. Para la próxima sesión larga conviene buscar la fuente antes. Calentamiento: la presión mejoró de forma clara respecto de D02 y D03. Se quedó sin mina en el Sharbo y usó lápiz (ver pendientes).
+
+---
 
 ### Sesión D03 — 2026-12-01 — Un ángel, tres negros
 - **Tamaño:** M (45 min)
