@@ -14,6 +14,7 @@ Leer los tres archivos del proyecto. **Primero desde el filesystem local** (Clau
 | Reglas, formatos, roadmap. **Manda sobre todo lo demás.** | `./00-CONTEXTO.md` | `https://raw.githubusercontent.com/personal-jadesreznio/drawing-plan/main/00-CONTEXTO.md` |
 | Última fecha, sesiones, backlog, pendientes | `./01-BITACORA.md` | `https://raw.githubusercontent.com/personal-jadesreznio/drawing-plan/main/01-BITACORA.md` |
 | Historia (solo si hay carril W) | `./02-BIBLIA.md` | `https://raw.githubusercontent.com/personal-jadesreznio/drawing-plan/main/02-BIBLIA.md` |
+| Stats (para el cierre de una sesión D) | `./03-STATS.md` | `https://raw.githubusercontent.com/personal-jadesreznio/drawing-plan/main/03-STATS.md` |
 
 Los entregables viejos viven en `./trofeos/`.
 
@@ -78,10 +79,11 @@ De ahí salen el tamaño (XS / M / L) y el tipo (D / W / DW). Por defecto: **DW*
 
 Criterios, en orden:
 1. Lo que corresponde a la fase actual.
-2. Que no repita el ejercicio de la sesión anterior.
-3. **Lo menos cubierto** según el Paso 2b, si entra en el tamaño.
-4. Que encaje en el tamaño elegido.
-5. Que use material que Jad efectivamente tenga.
+2. **Que respete la escalera de bases** (`00-CONTEXTO.md` §5.a.1). En Fase 1 se sigue el orden del backlog: un ejercicio que aplica un concepto a una figura o un personaje solo va si ese concepto ya se practicó en formas simples. Si falta una base, va la base. Le gana a "lo menos cubierto".
+3. Que no repita el ejercicio de la sesión anterior.
+4. **Lo menos cubierto** según el Paso 2b, si entra en el tamaño.
+5. Que encaje en el tamaño elegido.
+6. Que use material que Jad efectivamente tenga.
 
 Si la energía está baja, ir directo a las sesiones `B-90`+ (días malos).
 
@@ -98,19 +100,19 @@ Estructura fija:
 
 **Pedagogía: primero dibujar, después nombrar** (ver `00-CONTEXTO.md` §5.a). Jad nunca estudió dibujo: **no saltear conceptos**.
 - **Sesiones cortas (hasta ~30 min) = práctica.** Sin teoría antes. Al recibir las fotos, **devolución** en tres partes: qué aplicó por instinto (con el nombre técnico), qué faltó (con el nombre) y cómo funciona cada concepto (qué es, por qué funciona, variantes y conceptos vecinos). Ninguna observación sin el concepto que la explica.
-- **Sesiones largas (M, L) = estudio a fondo de UN tema** del índice de `teoria/README.md` (primero los ⬜ y los 🟡). Lección completa con ejemplos de las referencias de Jad y una fuente verificada buscada en el momento (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
+- **Sesiones largas (M, L) = estudio a fondo de UN tema**, el siguiente escalón de la escalera de bases (el índice de `teoria/README.md` lista los temas). Lección completa con ejemplos de las referencias de Jad y una fuente verificada buscada en el momento (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
 - Al cerrar, Jad dice en una línea qué se llevó. Va a la bitácora. **Todo concepto explicado se registra en el wiki `teoria/`**: crear o ampliar su página con la plantilla del README (qué es, por qué funciona, variantes, en mis referencias, en mis dibujos con link al trofeo, vecinos, fuentes) y actualizar el estado en el índice. Va en el mismo commit de la sesión.
 
 Reglas duras:
 - Máximo 1 video, idealmente menos de 15 min. Si es largo, dar el timestamp.
 - Nunca un ejercicio abstracto: si toca practicar cilindros, se practican dibujando algo del mundo de Jad.
-- Priorizar silueta, manchas negras y diseño por sobre el renderizado.
+- Priorizar silueta, manchas negras y diseño por sobre el renderizado, **pero sobre bases**: de lo simple a lo complejo, y los estudios de estilo al final.
 - **Logística explícita en cada ítem**, calentamiento incluido: herramienta, hoja (nueva o la misma), zona (mitad de arriba, un cuarto, página entera), tamaño aproximado, y si va encima de algo o aparte. Ejemplo: "Hoja nueva del A5. Mano en la mitad de arriba, tamaño real; cara en el cuarto de abajo a la izquierda, del tamaño de una moneda." Jad no tiene que decidir nada de esto.
 - **Personajes de la biblia, con recordatorio.** Si un ítem usa personajes del cómic, nombrarlos como "de tu historia" y recordar en una línea quién es cada uno y el rasgo que importa para el dibujo (por ejemplo: "el grande — el del medio, 18 años, cínico"). Si no, Jad los toma como figuras genéricas.
 
 ## Paso 7 — Cerrar
 
-Cerrar son **dos cosas, siempre las dos**: la entrada de bitácora y el trofeo.
+Cerrar son **dos cosas, siempre las dos**: la entrada de bitácora y el trofeo. En las sesiones de dibujo hay una tercera: **las stats** (7.c).
 
 ### 7.a — Bitácora
 
@@ -130,6 +132,15 @@ trofeos/D00-AAAA-MM-DD-slug.jpg
 - **Fuera de Claude Code:** devolver el bloque de bitácora listo para pegar y recordarle a Jad subir la foto a `trofeos/` desde github.com (se puede desde el celular, botón *Add file → Upload files*), con el nombre ya armado y dado en el mensaje.
 
 **El trofeo se guarda igual si el dibujo salió feo.** Es el registro, no un examen — esa es justamente la regla de `00-CONTEXTO.md` §7. Si Jad no sacó la foto, cerrar la bitácora igual y anotar el trofeo como pendiente; nunca dejar la sesión sin registrar por una foto faltante.
+
+### 7.c — Stats (sesiones D)
+
+Después de la devolución, evaluar en `03-STATS.md` **solo los sub-stats que aparecieron** en los entregables, con las reglas de la sección "Cómo se mide" de ese archivo:
+- **Dos ejes, y vale el menor:** si el concepto está (aplicación) y si se ve bien (ejecución). Jad pidió que cuente que quede lindo, no solo que aparezca.
+- **Objetivo, no amable.** Jad lo pidió así. Nada de subir para motivar ni de redondear para arriba.
+- Cada cambio cita el trofeo y el criterio, y va al HISTORIAL. Recalcular el rango del pilar y el general.
+- En el chat, una línea por subida ("⬆️ Sombra en las formas: Hierro II → Bronce IV, por `D05-…-b`") y el rango general. Si no subió nada, decirlo en una línea, sin consuelo.
+- En la bitácora, el campo **Stats** de la entrada resume los cambios.
 
 ## Prohibido
 

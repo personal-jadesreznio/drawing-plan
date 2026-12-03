@@ -2,7 +2,7 @@
 
 > Archivo de reglas y preferencias. Es la fuente de verdad sobre cómo se diseñan las sesiones.
 > Cambia poco. Si algo acá deja de ser cierto, se edita.
-> Última actualización: 2026-11-24
+> Última actualización: 2026-12-03
 
 ---
 
@@ -98,6 +98,20 @@ En L: se repiten los pasos 2–4 con distinto foco, o se profundiza el 4.
   - **Largas (M, L) = estudio a fondo de UN tema.** Lección completa: qué es, cómo funciona, ejemplos de las referencias de Jad y una fuente verificada (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
 - **El wiki de teoría (`teoria/`):** todo concepto explicado queda registrado ahí para que Jad lo pueda repasar, con una página por concepto. Una devolución crea o amplía la página en versión corta (🟡); una sesión larga la completa (✅). El índice de `teoria/README.md` es además la lista de temas para estudiar a fondo.
 
+## 5.a.1. De lo simple a lo complejo: bases antes que estilo (pedido de Jad, 2026-12-03)
+
+**Ningún concepto se aplica a un personaje completo sin haberlo practicado antes en formas simples.** En D04 se le pidió a Jad un ángel con sombras a lo Mignola sin haberle enseñado nunca dónde va una sombra según la luz ni cómo se construye un cuerpo. Lo resolvió por intuición, pero le faltaban las bases: ese es el error a no repetir.
+
+- **Cada tema se enseña como una escalera**, y se sube de a un escalón:
+  1. **Forma simple:** esfera, caja, cilindro, o un objeto real de la mesa que tenga esa forma.
+  2. **Objeto compuesto:** algo hecho de varias formas simples (un casco, una espada, un bicho).
+  3. **Cabeza.**
+  4. **Figura:** el cuerpo construido con volúmenes (maniquí).
+  5. **Personaje con estilo:** recién acá entran los estudios de estilo, como copiar a Mignola.
+- **Los estudios de estilo van al final, no al principio.** Copiar cómo resuelve algo un maestro sirve cuando ya se entiende qué está resolviendo.
+- **Antes de proponer un ejercicio, revisar qué bases necesita.** Si alguna no está hecha, va primero esa base. La escalera concreta está en el backlog de `01-BITACORA.md` (Fase 1, "escalera de bases").
+- **Las bases no son drills.** Cada escalón tiene motivo: objetos reales, cosas del mundo de Jad, criaturas. Lo que cambia es la complejidad, no la diversión.
+
 ## 5.b. Dos carriles: dibujo y escritura
 
 El proyecto avanza en dos carriles paralelos con **roles distintos**.
@@ -176,8 +190,8 @@ Cada fase termina en un entregable concreto. No se avanza por tiempo, se avanza 
 | Fase | Foco | Entregable |
 |---|---|---|
 | **0** | Setup y calibración | Este sistema funcionando + una hoja de "dónde estoy hoy" |
-| **1** | **Silueta y manchas negras** + confianza de mano, formas 3D básicas, caras simples | Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas |
-| **2** | Gesto, construcción de figura, proporciones | Model sheet de un personaje propio |
+| **1** | **Bases:** luz y sombra en formas simples, formas 3D, maniquí y proporciones básicas, caras simples + **silueta y manchas negras** encima de esas bases | Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas |
+| **2** | Gesto, construcción de figura a fondo, anatomía simplificada (torso, brazos, piernas, manos) | Model sheet de un personaje propio |
 | **3** | Perspectiva funcional + fondos (acá entran las reglas curvas) | Página de 5 viñetas con fondo |
 | **4** | Narrativa: encuadre, layout, flujo de lectura | 8 páginas en thumbnails de mi historia |
 | **5** | Entintado y color (Copics / digital) | Una página final entintada y coloreada |
@@ -235,9 +249,9 @@ Criterio: entretenidas, cortas, orientadas a resultado. Nada de cursos de 40 hor
 **El hilo común:** artistas **gráficos**, no renderizadores. Piensan en manchas negras, siluetas y diseño. Ninguno tiene línea limpia — todos tienen trazo con carácter visible. Varios (Mignola, DWJ, Ishida) dependen del **pincel**.
 
 **Qué implica para el plan:**
-- Priorizar **silueta, spot blacks y patrón de valor** por encima del sombreado con lápiz y la anatomía académica.
+- Priorizar **silueta, spot blacks y patrón de valor** por encima del sombreado con lápiz y la anatomía académica. **Pero sobre bases:** el estilo gráfico se apoya en entender la luz en formas simples y en saber construir una figura; no los reemplaza (ver §5.a.1). Mignola mismo construye con volúmenes muy simples.
 - La línea imperfecta es **un activo** en este registro, no un defecto a corregir. No pulir la línea prematuramente.
-- **Preferencia declarada: estilización sobre realismo.** El realismo le quita la gracia. Por lo tanto, el estudio de figura y anatomía **no es para dibujar correcto, es para poder deformar con seguridad**. Dosis baja y siempre orientada a diseño, nunca a precisión.
+- **Preferencia declarada: estilización sobre realismo.** El realismo le quita la gracia. Por lo tanto, el estudio de figura y anatomía **no es para dibujar correcto, es para poder deformar con seguridad**. Orientado a diseño, nunca a precisión, pero **suficiente para que la figura no salga deforme** (pedido de Jad, 2026-12-03): construcción por volúmenes y las formas grandes del cuerpo, no músculos académicos.
 - Vinland Saga es el outlier (dibujo observacional de años). Es norte de largo plazo. Lo aprovechable ya: investigación de vestuario, objetos y ambientación.
 - El registro emocional común es violencia + melancolía + emoción grande, con toques de folklore y rareza. Encaja con "fantasía con poderes, no superhéroes".
 
@@ -278,7 +292,7 @@ Frase gatillo: **"dame una sesión"**. Claude entonces:
 3. Entrega la sesión: máximo 3 ítems, un entregable.
 4. Al cierre, devuelve el bloque de bitácora listo para pegar.
 
-**Carpeta de trofeos:** `trofeos/` en el repo, con el nombre `D00-AAAA-MM-DD-slug.jpg` (número de sesión de dibujo; ver numeración en `01-BITACORA.md`). Foto de cada entregable, sin excepción, incluso los feos. Es el único registro de progreso que importa.
+**Carpeta de trofeos:** `trofeos/` en el repo, con el nombre `D00-AAAA-MM-DD-slug.jpg` (número de sesión de dibujo; ver numeración en `01-BITACORA.md`). Foto de cada entregable, sin excepción, incluso los feos. Es el registro de progreso. `03-STATS.md` lo traduce a rangos por pilar (pedido de Jad, 2026-12-03): mide lo que se ve en estas fotos, con evidencia, y nunca la constancia.
 
 Sacar la foto con el celular y subirla desde github.com (*Add file → Upload files*); en Claude Code la guarda y commitea Claude. El álbum de Fotos del celular sirve como paso intermedio, pero **el repo es el registro**: es lo único que Claude puede leer en la sesión siguiente.
 

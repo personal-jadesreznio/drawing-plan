@@ -1,6 +1,6 @@
 # Lenguaje de formas
 
-> Estado: 🟡 versión corta · Apareció en: D02, D03 · Última actualización: 2026-12-01
+> Estado: 🟡 versión corta · Apareció en: D02, D03, D04 · Última actualización: 2026-12-03
 
 ## Qué es
 
@@ -33,6 +33,7 @@ Las tres formas básicas cargan asociaciones que se aprenden del mundo físico: 
 
 - **D02:** el hombre grande, masa redonda y pesada, y el ángel, todo ángulo recto, ya hablaban lenguajes de forma distintos. Lo hice por instinto. → `trofeos/D02-2026-11-30-siluetas-a.jpg`, `-b`
 - **D03:** el ángel se lee amenazante porque es **triángulo dominante**: cuernos, garras, halo de pinchos y armadura en triángulos. → `trofeos/D03-2026-12-01-tres-negros-a.jpg`
+- **D04:** las rocas de Hellboy y el piso de mi ángel son triángulos con puntas: el negro también habla lenguaje de formas y se ve duro y hostil. → `trofeos/D04-2026-12-03-mignola-b.jpg`, `-d`
 - **Pendiente para `W-11`:** el grande y el chico se llevan pocos años, así que el tamaño no alcanza para diferenciarlos. Elegir una forma dominante distinta para cada uno.
 
 ## Conceptos vecinos

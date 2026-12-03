@@ -8,20 +8,26 @@ Todo lo que se va aprendiendo de dibujo y cómic, explicado para poder repasarlo
 
 | Concepto | Estado | Dónde apareció |
 |---|---|---|
-| [Lenguaje de formas](lenguaje-de-formas.md) | 🟡 versión corta | D02, D03 |
+| [Lenguaje de formas](lenguaje-de-formas.md) | 🟡 versión corta | D02, D03, D04 |
 | Silueta legible | ⬜ por explicar | D02, D03 |
 | Figura y fondo / espacio negativo | ⬜ por explicar | D03 |
-| Negro selectivo, o spot blacks | ⬜ por explicar | D03 |
-| Control de línea y presión | ⬜ por explicar | Calentamientos D02, D03 |
+| [Negro selectivo, o spot blacks](negro-selectivo.md) | ✅ estudiado a fondo (falta una fuente verificada) | D03, D04 |
+| [Jerarquía visual](jerarquia-visual.md) | 🟡 versión corta | D04 |
+| [Iluminación coherente](iluminacion-coherente.md) | 🟡 versión corta | D04 |
+| Control de línea y presión | ⬜ por explicar | Calentamientos D02, D03, D04 |
 | Contraste dentro de un elenco | ⬜ por explicar | D02, D03 |
 | Proporción y exageración | ⬜ por explicar | — |
+| Luz y sombra en formas simples (sombra propia, terminador, sombra proyectada) | ⬜ por explicar | Escalón `B-20` |
+| Formas 3D básicas (esfera, caja, cilindro) | ⬜ por explicar | Escalón `B-04` |
+| La cabeza como volumen | ⬜ por explicar | Escalón `B-21` |
+| Maniquí y construcción de figura (incluye el pecho como placa) | ⬜ por explicar | D04 (pectorales), escalones `B-30` a `B-32` |
 
 **Estados:**
 - ⬜ **Por explicar:** apareció en una sesión, pero todavía no tiene página.
 - 🟡 **Versión corta:** explicado en una devolución; falta estudiarlo a fondo en una sesión larga.
 - ✅ **Estudiado a fondo:** tuvo su sesión larga, con lección, fuente y ejercicio.
 
-Esta tabla es también la lista de **temas para estudiar a fondo**: las sesiones largas eligen de acá, empezando por los ⬜ y los 🟡.
+Esta tabla es también la lista de **temas para estudiar a fondo**. **El orden lo marca la escalera de bases** del backlog (`01-BITACORA.md`, Fase 1): de lo simple a lo complejo, sin saltar escalones. Los temas de estilo (negro selectivo, jerarquía) se profundizan cuando la escalera llega a ellos.
 
 ## Plantilla de página
 
