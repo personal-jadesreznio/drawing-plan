@@ -108,6 +108,7 @@ Reglas duras:
 - Nunca un ejercicio abstracto: si toca practicar cilindros, se practican dibujando algo del mundo de Jad.
 - Priorizar silueta, manchas negras y diseño por sobre el renderizado, **pero sobre bases**: de lo simple a lo complejo, y los estudios de estilo al final.
 - **Logística explícita en cada ítem**, calentamiento incluido: herramienta, hoja (nueva o la misma), zona (mitad de arriba, un cuarto, página entera), tamaño aproximado, y si va encima de algo o aparte. Ejemplo: "Hoja nueva del A5. Mano en la mitad de arriba, tamaño real; cara en el cuarto de abajo a la izquierda, del tamaño de una moneda." Jad no tiene que decidir nada de esto.
+- **Foto de la referencia en los ejercicios de observación** (pedido de Jad, 2026-12-04). Si un ítem se dibuja mirando algo real (objetos con luz, la propia mano), pedir en la consigna que Jad mande también **una foto de la referencia, tal como la ve desde donde dibuja**. La devolución compara el dibujo con la foto, no con lo que Claude supone que había.
 - **Personajes de la biblia, con recordatorio.** Si un ítem usa personajes del cómic, nombrarlos como "de tu historia" y recordar en una línea quién es cada uno y el rasgo que importa para el dibujo (por ejemplo: "el grande — el del medio, 18 años, cínico"). Si no, Jad los toma como figuras genéricas.
 
 ## Paso 7 — Cerrar

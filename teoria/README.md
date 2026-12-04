@@ -17,8 +17,8 @@ Todo lo que se va aprendiendo de dibujo y cómic, explicado para poder repasarlo
 | Control de línea y presión | ⬜ por explicar | Calentamientos D02, D03, D04 |
 | Contraste dentro de un elenco | ⬜ por explicar | D02, D03 |
 | Proporción y exageración | ⬜ por explicar | — |
-| Luz y sombra en formas simples (sombra propia, terminador, sombra proyectada) | ⬜ por explicar | Escalón `B-20` |
-| Formas 3D básicas (esfera, caja, cilindro) | ⬜ por explicar | Escalón `B-04` |
+| [Luz y sombra en formas simples](luz-y-sombra.md) (terminador, sombra propia, sombra proyectada, familia de sombra) | ✅ estudiado a fondo (falta una fuente verificada) | D05 |
+| Formas 3D básicas (esfera, caja, cilindro) | ⬜ por explicar (se tocó en D05 dentro de luz y sombra) | D05, escalón `B-04` |
 | La cabeza como volumen | ⬜ por explicar | Escalón `B-21` |
 | Maniquí y construcción de figura (incluye el pecho como placa) | ⬜ por explicar | D04 (pectorales), escalones `B-30` a `B-32` |
 
