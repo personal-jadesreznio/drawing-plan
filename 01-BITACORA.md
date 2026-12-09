@@ -8,17 +8,19 @@
 ## ESTADO ACTUAL
 
 - **Fase:** 1 — Silueta y manchas negras (la Fase 0 cerró con la línea base de la sesión D01)
-- **Sesiones completadas:** 6 — historia: H01, H02 · dibujo: D01, D02, D03, D04
+- **Sesiones completadas:** 7 — historia: H01, H02 · dibujo: D01, D02, D03, D04, D05
 - **Numeración:** dos contadores separados desde 2026-11-26. **D** = dibujo (las DW también cuentan como D, porque dejan foto), **H** = historia. Se usa H y no W para no confundir con los códigos `W-xx` del backlog. La sesión de setup no lleva número
-- **Última sesión:** 2026-12-03 (`B-10`, tipo D, M de 45 min)
-- **Concepto más reciente:** Negro selectivo, estudiado a fondo: agrupar, bordes perdidos, color local; más jerarquía visual e iluminación coherente
+- **Última sesión:** 2026-12-04 (`B-20`, tipo D, M de 45 min)
+- **Concepto más reciente:** Luz y sombra en formas simples, estudiado a fondo: terminador, sombra propia, sombra proyectada, contacto, familia de sombra; más el límite del borde perdido
 - **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas
-- **Cambio de rumbo (2026-12-03, feedback de Jad):** el bloque gráfico (D02 a D04) se adelantó a las bases. **Ahora va la escalera de bases, en orden** (ver backlog), empezando por `B-20` (una luz, tres formas). Lo gráfico vuelve cuando haya bases: el escalón final es `B-13`, la revancha de Mignola. Las siluetas del elenco real siguen esperando a `W-11`
+- **Cambio de rumbo (2026-12-03, feedback de Jad):** el bloque gráfico (D02 a D04) se adelantó a las bases. **Ahora va la escalera de bases, en orden** (ver backlog), `B-20` hecho en D05; **sigue `B-04`** (bicho de cajas y cilindros, con luz). Lo gráfico vuelve cuando haya bases: el escalón final es `B-13`, la revancha de Mignola. Las siluetas del elenco real siguen esperando a `W-11`
 - **Biblia:** 443 líneas, secciones 1 a 9 con contenido. Trama, mito de origen, ciclo, clímax coreografiado, sistema de poderes y arcos de los dos protagonistas. Falta el tema, los nombres, los detalles de mundo y el mapa de capítulos
-- **Stats:** rango general **Hierro III** (calibración inicial, 2026-12-03). Ficha completa en [`03-STATS.md`](03-STATS.md)
-- **Trofeos:** 12 fotos de 4 sesiones: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`) los tres negros (`D03-…-a/b`) y Mignola (`D04-…-a/b/c/d`)
+- **Stats:** rango general **Hierro II** (después de D05; venía de Hierro III). Ficha completa en [`03-STATS.md`](03-STATS.md)
+- **Trofeos:** 17 fotos de 5 sesiones: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`) los tres negros (`D03-…-a/b`), Mignola (`D04-…-a/b/c/d`) y una luz (`D05-…-a/b/c/d/e`)
 - **Materiales:** completos para Fase 1. Papel (A5 + A4 de 120 g), brush pen, regla recta y Copic 100 Black ✅ — actualizado 2026-09-03
+- **Fuentes vistas:** ninguna hasta D05 (2026-12-09, Jad: "asumí que no vi ningún video"). Les falta la fuente a los temas ya trabajados: luz y sombra, negro selectivo, lenguaje de formas, iluminación coherente y jerarquía visual. Cuando un tema de estos vuelva a una sesión (repaso, base de un escalón), pasar su video o su página. Cuando Jad confirme que la vio, sacarla de esta lista
 - **Pendientes abiertos:**
+  - [ ] **Una lámpara para las sesiones de luz:** en D05 usó la linterna del celular. Para la próxima con sombras (`B-04`), un velador o una lámpara de escritorio que se pueda orientar
   - [ ] **Minas para el Sharbo X:** se quedó sin mina el 2026-12-03. El portaminas es casi seguro de 0.5 (puede ser 0.3; revisar el cuerpo). Las minas de repuesto que tiene son 0.7 y no le entran
   - [ ] **Inconsistencia en la biblia:** la tabla de arcos cruzados dice que el grande parte "a los 10 años"; el resto del documento dice 18. Corregir en la próxima sesión de historia
   - [ ] Probar si el brush pen al agua se corre bajo los Copics, y si los 120 g aguantan el marcador (va dentro de `B-02`)
@@ -57,7 +59,7 @@ Candidatas. No es un orden fijo — Claude elige según el hueco de tiempo, la e
 Pedido de Jad (2026-12-03): empezar por lo simple e ir complejizando, porque le faltan bases (ver `00-CONTEXTO.md` §5.a.1). Esta lista **sí tiene orden**: se sube de a un escalón. Se puede saltar uno solo si la devolución muestra que ya está. Cada escalón es candidato a sesión larga, con su lección a fondo.
 
 _Luz y sombra_
-1. `B-20` **Una luz, tres formas.** Objetos reales de la mesa con forma de esfera, caja y cilindro (una naranja, un libro, una taza), con una sola luz de costado (velador o linterna del celular). Aprender dónde va la luz, dónde la sombra propia, el terminador y la sombra proyectada. Primero mirando, después resuelto en negro plano. _[M]_
+1. ~~`B-20` **Una luz, tres formas.**~~ ✅ hecho en la sesión D05. Objetos reales de la mesa con forma de esfera, caja y cilindro (una naranja, un libro, una taza), con una sola luz de costado (velador o linterna del celular). Aprender dónde va la luz, dónde la sombra propia, el terminador y la sombra proyectada. Primero mirando, después resuelto en negro plano. _[M]_
 2. `B-04` **Cajas y cilindros = criaturas, con luz.** Un bicho de fantasía armado con formas simples, iluminado de un costado, y las sombras en negro plano. _[M]_
 3. `B-21` **La cabeza como volumen.** La cabeza como esfera más caja, girada en distintas direcciones, y la luz desde cuatro lados distintos. Prepara para `B-05`. _[M]_
 
@@ -104,6 +106,19 @@ _Línea_
 ---
 
 ## REGISTRO DE SESIONES
+
+### Sesión D05 — 2026-12-04 — Una luz, tres formas
+- **Tamaño:** M (45 min, se estiró un poco), sesión larga de estudio a fondo. Primer escalón de la escalera de bases
+- **Tipo:** D (solo dibujo)
+- **Días desde la anterior:** 1
+- **Concepto trabajado:** **Luz y sombra en formas simples** (`B-20`), con lección completa: la regla madre (mira a la luz o le da la espalda), terminador, sombra propia, sombra proyectada, contacto, brillo y luz reflejada; cómo cambia en esfera, caja y cilindro; la inversión de adentro de la taza; las cuatro reglas de la sombra proyectada; la familia de sombra como puente a la tinta. Apareció en la devolución: **el límite del borde perdido** (si la mancha no describe la forma, va una línea fina del lado de la luz) y que la sombra de adentro de la taza es **proyectada**, no propia
+- **Hecho:** Calentamiento de líneas y elipses, con elipses verticales por cuenta propia; varias salieron con forma de huevo y con doble contorno. Una fruta, una goma (en vez del libro) y una taza con un velador, en dos columnas: mapa de sombras en lápiz con rayado y, en la otra columna, lo mismo en negro plano con brush pen. **La fruta en negro es lo mejor de las cinco sesiones:** media luna y sombra proyectada en una sola mancha y borde perdido en la luz; la esfera se lee entera. La goma y la taza se disolvieron: la mancha no describía la forma, y en la taza la sombra de adentro cruzó el borde de la boca. Predicción con la taza y la luz del otro lado: dirección, terminador vertical, inversión de adentro, aro del borde y contacto bien predichos; la taza, mejor construida que en las columnas. Al mirar la real la resolvió en negro plano (rellenó en vez de corregir con línea): la sombra de adentro era mucho más grande de lo previsto (media boca y no una franja) y el asa tiraba su propia sombra sobre la mesa, que no había previsto. Resultado: la taza se lee clara, con dos tonos.
+- **Entregable:** `trofeos/D05-2026-12-04-una-luz-a.jpg` (calentamiento), `-b` (las tres formas en lápiz, dos columnas), `-c` (la misma hoja con una columna entintada), `-d` (predicción de la taza en lápiz) y `-e` (la taza real en negro plano).
+- **Cómo se sintió:** Bien: "quizás la mejor sesión hasta ahora". **Qué se llevó:** que le sirve la teoría y la quiere más presente. Pidió (1) **devoluciones más detalladas** y (2) que **siempre se le recuerde ver el video** de la sesión: no venía viendo ninguno y siente que es material importante. Una página de teoría también le sirve como fuente. Quedaron como reglas en la skill y en `00-CONTEXTO.md` §5.a
+- **Stats:** ⬆️ Sombra en las formas Hierro II → Bronce III · Iluminación coherente Bronce IV → Bronce I · Negro selectivo Bronce II → Bronce I · Patrón de valores Hierro I → Bronce IV · Formas 3D básicas Hierro IV → Bronce III · Construcción de objetos Bronce IV → Bronce II · Perspectiva Hierro IV → Hierro III · Curvas y elipses Hierro III → Hierro II · Economía Hierro II → Bronce IV · Tinta Bronce IV → Bronce III · Grafito Hierro III → Hierro II. Pilares: Mano y Forma y espacio a Bronce IV, Luz y valor a Bronce III, Acabado a Hierro I. **General: Hierro III → Hierro II.**
+- **Notas para la próxima:** Wiki: página nueva `teoria/luz-y-sombra.md` (✅, sin fuente verificada: la red de la sesión bloquea YouTube y Proko) y el límite del borde perdido agregado a `negro-selectivo.md`. Siguiente escalón: `B-04` (un bicho de cajas y cilindros, con luz). Para llevar: (1) un solo tono parejo en lápiz, sin rayado con huecos; (2) en la predicción, pensar la sombra de adentro como proyectada (cuanto más baja la luz, más grande) y que cada parte que sobresale, como el asa, tira su propia sombra; (3) dejar línea fina donde el borde perdido borra la forma. La consigna de la predicción pedía corregir con línea encima del lápiz; Jad rellenó, y la comparación se hizo con las fotos `-d` y `-e`. El Sharbo sigue sin mina: se usó lápiz NYONI. **Pedido de Jad:** en los ejercicios de observación, mandar también **una foto del objeto real iluminado**, para comparar el dibujo con lo que veía. Quedó como regla en la skill.
+
+---
 
 ### Sesión D04 — 2026-12-03 — Ver como Mignola
 - **Tamaño:** M (45 min), sesión larga de estudio a fondo. La primera con el formato nuevo

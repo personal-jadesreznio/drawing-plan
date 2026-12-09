@@ -2,24 +2,24 @@
 
 > La ficha de Jad como dibujante. Mide cuánto sabe hacer, no cuánto se esforzó.
 > Pedido de Jad (2026-12-03): **100% objetivo, no para hacerlo sentir bien.**
-> Se actualiza al cierre de cada sesión de dibujo. Última actualización: 2026-12-03 (calibración inicial, D01 a D04).
+> Se actualiza al cierre de cada sesión de dibujo. Última actualización: 2026-12-04 (D05).
 
 ---
 
 ## FICHA
 
-**Rango general: Hierro III**
+**Rango general: Hierro II**
 
 | Pilar | Rango | Qué lo frena |
 |---|---|---|
-| Mano | **Hierro I** | Las elipses y la economía de trazo |
-| Forma y espacio | **Hierro III** | Nunca se practicaron las formas 3D a propósito |
+| Mano | **Bronce IV** | Las elipses (forma de huevo, doble contorno) |
+| Forma y espacio | **Bronce IV** | La perspectiva, y rotar formas sin evaluar |
 | Cuerpo: estructura | **Madera II** | Sin construcción: el cuerpo sale de palitos y contornos |
 | Cuerpo: actuación | **Hierro IV** | Las poses son rígidas y simétricas |
-| Luz y valor | **Hierro I** | La sombra sale en trazos sueltos, no en manchas con forma |
+| Luz y valor | **Bronce III** | Cuando la mancha no describe la forma, el objeto se disuelve |
 | Diseño | **Hierro II** | Se lee, pero la ejecución es tosca |
 | Narrativa visual | **Hierro III** | Solo se evaluó un sub-stat (falta la primera tira) |
-| Acabado | **Hierro II** | Rellenos de tinta con vetas, grafito con trazo peludo |
+| Acabado | **Hierro I** | Grafito: rayado con huecos en lugar de tono parejo |
 
 ---
 
@@ -27,21 +27,21 @@
 
 `—` = todavía no apareció en ningún dibujo. No cuenta para el promedio.
 
-### Mano — Hierro I
+### Mano — Bronce IV
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
 | Trazo seguro | Bronce II | Líneas largas en todos los calentamientos (D01 a D04), parejas pero con temblor en las puntas | Líneas que se vean limpias, no solo rectas |
-| Curvas y elipses | Hierro III | D01-a: elipses torcidas y sin cerrar; las curvas del dragón son fluidas | Elipses que cierren y mantengan la forma |
+| Curvas y elipses | Hierro II | D01-a y D05-a: elipses con forma de huevo y doble contorno; la boca de la taza en D05-d, pareja | Elipses simétricas de una sola pasada (ghosting) |
 | Grosor según la presión | Bronce IV | D02-c sin variación → D04-a con huso claro y puntas afinadas | Que la variación aparezca dentro de un dibujo, no solo en el calentamiento |
-| Economía | Hierro II | D04-c: unos quince trazos del mismo peso; las copias de Mignola ya reducen | Resolver una figura con pocas manchas decididas |
+| Economía | Bronce IV | D05-c y -e: la fruta y la taza resueltas con una sola mancha; en lápiz sigue el doble contorno | Lo mismo en una figura, no solo en objetos |
 
-### Forma y espacio — Hierro III
+### Forma y espacio — Bronce IV
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
-| Formas 3D básicas | Hierro IV | D01-c: el dock se lee como caja, salió por instinto | `B-20` |
-| Construcción de objetos | Bronce IV | D01-c (dock), D02-a (la sandalia, que se lee clara) | Otro objeto que se lea igual de bien (`B-04`) |
+| Formas 3D básicas | Bronce III | D05: esfera, caja y cilindro se leen; el cilindro de D05-d se para derecho | `B-04` |
+| Construcción de objetos | Bronce II | D02-a (la sandalia), D05-d (la taza con asa) | Un objeto que además se vea lindo, no solo correcto (`B-04`) |
 | Rotar formas en el espacio | — | — | `B-21` |
-| Perspectiva | Hierro IV | D01-c y D02-a: perspectiva intuitiva, con la caja algo torcida | Fase 3 |
+| Perspectiva | Hierro III | D05-d: la boca de la taza coherente con verla desde arriba | Fase 3 |
 
 ### Cuerpo: estructura — Madera II
 | Sub-stat | Rango | Evidencia | Para subir |
@@ -60,13 +60,13 @@
 | Gesto | Madera I | Poses rígidas y frontales; el ángel de D04 ya tiene algo de actitud | Una figura con línea de acción |
 | Pose y lenguaje corporal | Hierro II | D02 (el hombre con los brazos arriba, el nene con el globo), D04 (el ángel agazapado se lee amenazante) | Que la pose se lea sin rigidez |
 
-### Luz y valor — Hierro I
+### Luz y valor — Bronce III
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
-| Sombra en las formas | Hierro II | D02-a (la sandalia con el lado oscuro), D04-c (sombra del lado opuesto a la luz), sin haber aprendido cómo va | `B-20` |
-| Iluminación coherente | Bronce IV | D04-c: todo el negro del mismo lado, sin errores; la ejecución es en trazos | Otra sesión con luz coherente y mejor ejecución |
-| Negro selectivo | Bronce II | D03-a (negro por planos), D04-d (el piso que ancla) | Manchas agrupadas que se vean bien, no solo que funcionen |
-| Patrón de valores | Hierro I | D04-c ruidoso → D04-d con jerarquía; D03 en negativo, confuso | Un dibujo que se lea bien de entrada, sin corrección |
+| Sombra en las formas | Bronce III | D05: terminador de la esfera, caras de la caja, inversión de adentro de la taza tres veces bien; erró el tamaño de la sombra interior y la del asa | Que la sombra salga bien también en un objeto inventado (`B-04`) |
+| Iluminación coherente | Bronce I | D04-c y D05 (dos posiciones de luz, todo coherente); la fruta y la taza en negro ya se ven limpias | Plata: coherente y limpio en un dibujo entero |
+| Negro selectivo | Bronce I | D03-a, D04-d y D05-c: la fruta, con la familia de sombra en una mancha y borde perdido, ya se ve bien; la goma se disolvió | Que no se disuelva ningún objeto de la hoja |
+| Patrón de valores | Bronce IV | D05-e: la taza en dos tonos se lee clara de entrada | Lo mismo en una figura |
 
 ### Diseño — Hierro II
 | Sub-stat | Rango | Evidencia | Para subir |
@@ -85,11 +85,11 @@
 | Armado y recorrido de la página | — | — | `B-07` |
 | Que se entienda la acción | — | — | `B-07` |
 
-### Acabado — Hierro II
+### Acabado — Hierro I
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
-| Grafito | Hierro III | D01: trazo liviano y peludo, con varias pasadas por línea | Una línea por trazo |
-| Tinta | Bronce IV | D02: rellenos con vetas → D04-d: el piso negro sólido y parejo | Bordes de mancha limpios |
+| Grafito | Hierro II | D01 y D05-b: varias pasadas por línea y rayado con huecos | Tono parejo y una línea por trazo |
+| Tinta | Bronce III | D05-c y -e: manchas grandes con borde limpio; quedan vetas de la tinta al agua | Segunda pasada cuando la primera seca |
 | Color | — | — | `B-02`, Fase 5 |
 
 ---
@@ -115,6 +115,20 @@ Solo hitos que se pueden comprobar. Nada por asistir ni por rachas.
 ## HISTORIAL
 
 Cada cambio, con la sesión y la evidencia. Lo más nuevo arriba.
+
+- **2026-12-04 — D05 (una luz, tres formas).** General **Hierro III → Hierro II**.
+  - ⬆️ Sombra en las formas: Hierro II → Bronce III (`D05-…-b` a `-e`: aplica la regla cuando se pide, con errores visibles; se lee con claridad).
+  - ⬆️ Iluminación coherente: Bronce IV → Bronce I (Bronce en D04 y D05; la fruta y la taza ya muestran ejecución de Plata).
+  - ⬆️ Negro selectivo: Bronce II → Bronce I (la fruta de `-c` muestra Plata; la goma, no).
+  - ⬆️ Patrón de valores: Hierro I → Bronce IV (`-e` se lee de entrada, sin corrección).
+  - ⬆️ Formas 3D básicas: Hierro IV → Bronce III (las tres formas se leen; el cilindro de `-d`, claro).
+  - ⬆️ Construcción de objetos: Bronce IV → Bronce II (Bronce en D02 y D05).
+  - ⬆️ Perspectiva: Hierro IV → Hierro III (`-d`).
+  - ⬆️ Curvas y elipses: Hierro III → Hierro II (errores grandes en D01 y D05: forma de huevo, doble contorno).
+  - ⬆️ Economía: Hierro II → Bronce IV (una mancha por objeto en `-c` y `-e`).
+  - ⬆️ Tinta: Bronce IV → Bronce III (bordes limpios; quedan vetas).
+  - ⬆️ Grafito: Hierro III → Hierro II (errores grandes en D01 y D05).
+  - Pilares: Mano Hierro I → Bronce IV · Forma y espacio Hierro III → Bronce IV · Luz y valor Hierro I → Bronce III · Acabado Hierro II → Hierro I.
 
 - **2026-12-03 — Calibración inicial** con los 12 trofeos de D01 a D04. Rango general: **Hierro III**. El pilar más bajo es *Cuerpo: estructura* (Madera II), y coincide con lo que dijo Jad al cerrar D04.
 
