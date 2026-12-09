@@ -2,7 +2,7 @@
 
 > La ficha de Jad como dibujante. Mide cuánto sabe hacer, no cuánto se esforzó.
 > Pedido de Jad (2026-12-03): **100% objetivo, no para hacerlo sentir bien.**
-> Se actualiza al cierre de cada sesión de dibujo. Última actualización: 2026-12-04 (D05).
+> Se actualiza al cierre de cada sesión de dibujo. Última actualización: 2026-12-09 (D06).
 
 ---
 
@@ -12,14 +12,14 @@
 
 | Pilar | Rango | Qué lo frena |
 |---|---|---|
-| Mano | **Bronce IV** | Las elipses (forma de huevo, doble contorno) |
+| Mano | **Bronce III** | Las elipses: la mitad todavía con doble contorno al cerrar |
 | Forma y espacio | **Bronce IV** | La perspectiva, y rotar formas sin evaluar |
 | Cuerpo: estructura | **Madera II** | Sin construcción: el cuerpo sale de palitos y contornos |
 | Cuerpo: actuación | **Hierro IV** | Las poses son rígidas y simétricas |
-| Luz y valor | **Bronce III** | Cuando la mancha no describe la forma, el objeto se disuelve |
+| Luz y valor | **Bronce II** | Dónde termina una sombra proyectada sobre otra pieza (los pies de D06) y la sombra del piso sin la forma del objeto |
 | Diseño | **Hierro II** | Se lee, pero la ejecución es tosca |
 | Narrativa visual | **Hierro III** | Solo se evaluó un sub-stat (falta la primera tira) |
-| Acabado | **Hierro I** | Grafito: rayado con huecos en lugar de tono parejo |
+| Acabado | **Bronce IV** | Grafito: rayado con huecos en lugar de tono parejo |
 
 ---
 
@@ -30,15 +30,15 @@
 ### Mano — Bronce IV
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
-| Trazo seguro | Bronce II | Líneas largas en todos los calentamientos (D01 a D04), parejas pero con temblor en las puntas | Líneas que se vean limpias, no solo rectas |
-| Curvas y elipses | Hierro II | D01-a y D05-a: elipses con forma de huevo y doble contorno; la boca de la taza en D05-d, pareja | Elipses simétricas de una sola pasada (ghosting) |
+| Trazo seguro | Bronce I | Líneas largas en todos los calentamientos; en D06-a, seis de borde a borde, de una pasada y limpias, sin temblor en las puntas. En D06-f, las aristas de la caja con Multiliner, seguras | Plata: lo mismo dentro de un dibujo, no solo en el calentamiento |
+| Curvas y elipses | Hierro I | D01-a y D05-a: forma de huevo y doble contorno. D06-a: con ghosting, 4 de 9 de una sola vuelta; el resto con la segunda pasada al cerrar, del lado derecho | Levantar el lápiz justo al cerrar la vuelta |
 | Grosor según la presión | Bronce IV | D02-c sin variación → D04-a con huso claro y puntas afinadas | Que la variación aparezca dentro de un dibujo, no solo en el calentamiento |
-| Economía | Bronce IV | D05-c y -e: la fruta y la taza resueltas con una sola mancha; en lápiz sigue el doble contorno | Lo mismo en una figura, no solo en objetos |
+| Economía | Bronce II | D05-c y -e: una mancha por objeto; D06-d: todo el costado del robot en una sola mancha. En lápiz sigue el doble contorno (los pies de D06-b) | Una pasada por línea también en lápiz |
 
 ### Forma y espacio — Bronce IV
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
-| Formas 3D básicas | Bronce III | D05: esfera, caja y cilindro se leen; el cilindro de D05-d se para derecho | `B-04` |
+| Formas 3D básicas | Bronce II | D05: esfera, caja y cilindro se leen; D06-b: el robot armado con las tres, con las cajas dibujadas de vidrio | Elipses de las puntas coherentes con el punto de vista (`B-21`) |
 | Construcción de objetos | Bronce II | D02-a (la sandalia), D05-d (la taza con asa) | Un objeto que además se vea lindo, no solo correcto (`B-04`) |
 | Rotar formas en el espacio | — | — | `B-21` |
 | Perspectiva | Hierro III | D05-d: la boca de la taza coherente con verla desde arriba | Fase 3 |
@@ -63,10 +63,10 @@
 ### Luz y valor — Bronce III
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
-| Sombra en las formas | Bronce III | D05: terminador de la esfera, caras de la caja, inversión de adentro de la taza tres veces bien; erró el tamaño de la sombra interior y la del asa | Que la sombra salga bien también en un objeto inventado (`B-04`) |
+| Sombra en las formas | Bronce II | D05 (la taza) y D06-d, en un objeto inventado: caras de la caja, franjas de los cilindros y la sombra del cuerpo sobre las piernas, bien; en los pies, la sombra de la pantorrilla bien pensada pero tapando también el lado de la luz, y el mapa necesitó dos correcciones | Acertar el mapa de sombras de una, sin corrección (`B-21`) |
 | Iluminación coherente | Bronce I | D04-c y D05 (dos posiciones de luz, todo coherente); la fruta y la taza en negro ya se ven limpias | Plata: coherente y limpio en un dibujo entero |
 | Negro selectivo | Bronce I | D03-a, D04-d y D05-c: la fruta, con la familia de sombra en una mancha y borde perdido, ya se ve bien; la goma se disolvió | Que no se disuelva ningún objeto de la hoja |
-| Patrón de valores | Bronce IV | D05-e: la taza en dos tonos se lee clara de entrada | Lo mismo en una figura |
+| Patrón de valores | Bronce II | D05-e y D06-d: frente blanco contra costado negro, el volumen se lee de entrada; en D06 la sombra del piso pesa más que el robot | Que la mancha más grande no le gane a la figura |
 
 ### Diseño — Hierro II
 | Sub-stat | Rango | Evidencia | Para subir |
@@ -89,7 +89,7 @@
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
 | Grafito | Hierro II | D01 y D05-b: varias pasadas por línea y rayado con huecos | Tono parejo y una línea por trazo |
-| Tinta | Bronce III | D05-c y -e: manchas grandes con borde limpio; quedan vetas de la tinta al agua | Segunda pasada cuando la primera seca |
+| Tinta | Bronce II | D05-c, -e y D06-d: manchas grandes con borde limpio; quedan vetas en la sombra del piso y un contorno de más en el brazo | Segunda pasada cuando la primera seca |
 | Color | — | — | `B-02`, Fase 5 |
 
 ---
@@ -115,6 +115,17 @@ Solo hitos que se pueden comprobar. Nada por asistir ni por rachas.
 ## HISTORIAL
 
 Cada cambio, con la sesión y la evidencia. Lo más nuevo arriba.
+
+- **2026-12-09 — D06 (bicho de cajas, una luz).** General **Hierro II** (sin cambio: 7,5 de promedio, le falta para Hierro I).
+  - ⬆️ Sombra en las formas: Bronce III → Bronce II (Bronce por segunda sesión, ahora en un objeto inventado: `D06-…-d`).
+  - ⬆️ Formas 3D básicas: Bronce III → Bronce II (Bronce en D05 y D06: el robot de `-b`).
+  - ⬆️ Patrón de valores: Bronce IV → Bronce II (Bronce en D05-e y D06-d).
+  - ⬆️ Economía: Bronce IV → Bronce II (una mancha por zona en D05 y D06).
+  - ⬆️ Tinta: Bronce III → Bronce II (bordes limpios en D05 y D06; siguen las vetas).
+  - Sin cambio: iluminación coherente y negro selectivo (ya en Bronce I; los pies y la sombra del piso no muestran Plata), construcción de objetos, curvas y elipses (los pies con varias pasadas), perspectiva.
+  - ⬆️ Trazo seguro: Bronce II → Bronce I (`D06-…-a`: líneas limpias, ya muestran parte del criterio de Plata).
+  - ⬆️ Curvas y elipses: Hierro II → Hierro I (`-a`: casi la mitad de las elipses de una vuelta, que es parte del criterio de Bronce).
+  - Pilares: Mano Bronce IV → Bronce III · Luz y valor Bronce III → Bronce II · Acabado Hierro I → Bronce IV.
 
 - **2026-12-04 — D05 (una luz, tres formas).** General **Hierro III → Hierro II**.
   - ⬆️ Sombra en las formas: Hierro II → Bronce III (`D05-…-b` a `-e`: aplica la regla cuando se pide, con errores visibles; se lee con claridad).
