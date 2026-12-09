@@ -2,7 +2,7 @@
 
 > Archivo de reglas y preferencias. Es la fuente de verdad sobre cómo se diseñan las sesiones.
 > Cambia poco. Si algo acá deja de ser cierto, se edita.
-> Última actualización: 2026-12-03
+> Última actualización: 2026-12-09
 
 ---
 
@@ -96,6 +96,8 @@ En L: se repiten los pasos 2–4 con distinto foco, o se profundiza el 4.
 - **Dos tipos de sesión según el largo:**
   - **Cortas (XS, hasta ~30 min) = práctica.** Se dibuja primero, sin teoría previa, y la devolución nombra y explica los conceptos al final.
   - **Largas (M, L) = estudio a fondo de UN tema.** Lección completa: qué es, cómo funciona, ejemplos de las referencias de Jad y una fuente verificada (video con link y minuto, o una hoja de Etherington). Después, ejercicio aplicado y devolución.
+- **Devolución detallada, dibujo por dibujo** (pedido de Jad, 2026-12-09). Nada de un comentario general de la hoja: cada dibujo con su zona señalada, qué funciona, qué no, el concepto de cada cosa y una corrección concreta para la próxima.
+- **La fuente se mira de verdad** (pedido de Jad, 2026-12-09). El video o la página de teoría es un paso de la sesión, con su timer y el minuto exacto, y Claude lo recuerda siempre. Una página de teoría (del wiki o de Etherington) vale igual que un video.
 - **El wiki de teoría (`teoria/`):** todo concepto explicado queda registrado ahí para que Jad lo pueda repasar, con una página por concepto. Una devolución crea o amplía la página en versión corta (🟡); una sesión larga la completa (✅). El índice de `teoria/README.md` es además la lista de temas para estudiar a fondo.
 
 ## 5.a.1. De lo simple a lo complejo: bases antes que estilo (pedido de Jad, 2026-12-03)
