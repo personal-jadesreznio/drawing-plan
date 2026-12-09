@@ -1,6 +1,6 @@
 # Jerarquía visual
 
-> Estado: 🟡 versión corta · Apareció en: D04 · Última actualización: 2026-12-03
+> Estado: 🟡 versión corta · Apareció en: D04, D06 · Última actualización: 2026-12-09
 
 ## Qué es
 
@@ -24,6 +24,7 @@ El ojo va primero a lo que **más pesa**: el mayor contraste, la mancha más gra
 ## En mis dibujos
 
 - **D04, el ángel** (`trofeos/D04-2026-12-03-mignola-c.jpg` → `-d`): antes, quince trazos del mismo peso y ninguna jerarquía. Después, con un piso negro grande, el ojo arranca abajo, sube por el cuerpo y termina en la máscara.
+- **D06, el robot** (`trofeos/D06-2026-12-09-bicho-cajas-d.jpg`): el caso al revés. La sombra del piso es la mancha negra más grande, más pesada que todo el robot, y el ojo se va primero a la esquina de abajo a la derecha. En D04 el piso negro funcionaba porque era más chico que la figura y la figura se fundía en él. **Regla práctica:** la mancha más grande de la hoja tiene que estar en lo que querés que se mire, o ser más chica que eso.
 
 ## Conceptos vecinos
 

@@ -11,14 +11,14 @@ Todo lo que se va aprendiendo de dibujo y cómic, explicado para poder repasarlo
 | [Lenguaje de formas](lenguaje-de-formas.md) | 🟡 versión corta | D02, D03, D04 |
 | Silueta legible | ⬜ por explicar | D02, D03 |
 | Figura y fondo / espacio negativo | ⬜ por explicar | D03 |
-| [Negro selectivo, o spot blacks](negro-selectivo.md) | ✅ estudiado a fondo (falta una fuente verificada) | D03, D04 |
-| [Jerarquía visual](jerarquia-visual.md) | 🟡 versión corta | D04 |
+| [Negro selectivo, o spot blacks](negro-selectivo.md) | ✅ estudiado a fondo | D03, D04, D06 |
+| [Jerarquía visual](jerarquia-visual.md) | 🟡 versión corta | D04, D06 |
 | [Iluminación coherente](iluminacion-coherente.md) | 🟡 versión corta | D04 |
 | Control de línea y presión | ⬜ por explicar | Calentamientos D02, D03, D04 |
 | Contraste dentro de un elenco | ⬜ por explicar | D02, D03 |
 | Proporción y exageración | ⬜ por explicar | — |
-| [Luz y sombra en formas simples](luz-y-sombra.md) (terminador, sombra propia, sombra proyectada, familia de sombra) | ✅ estudiado a fondo (falta una fuente verificada) | D05 |
-| Formas 3D básicas (esfera, caja, cilindro) | ⬜ por explicar (se tocó en D05 dentro de luz y sombra) | D05, escalón `B-04` |
+| [Luz y sombra en formas simples](luz-y-sombra.md) (terminador, sombra propia, sombra proyectada, familia de sombra) | ✅ estudiado a fondo | D05, D06 |
+| [Formas 3D básicas](formas-3d.md) (esfera, caja, cilindro; dibujar a través) | 🟡 versión corta | D05, D06 |
 | La cabeza como volumen | ⬜ por explicar | Escalón `B-21` |
 | Maniquí y construcción de figura (incluye el pecho como placa) | ⬜ por explicar | D04 (pectorales), escalones `B-30` a `B-32` |
 
