@@ -56,4 +56,4 @@ _Pendiente: se completa cuando se estudie a fondo._
 
 ## Fuentes
 
-- Proko, ["How to Draw the Head from Any Angle"](https://www.youtube.com/watch?v=1EPNYWeEf1U) (5:12), entero. Resume el método Loomis. Es el video de D07. Verificados el título, el canal, la duración y la descripción, pero no la transcripción. Falta que Jad confirme si lo vio.
+- ✔ Visto por Jad (D07): Proko, ["How to Draw the Head from Any Angle"](https://www.youtube.com/watch?v=1EPNYWeEf1U) (5:12), entero. Resume el método Loomis. Es el video de D07. Verificados el título, el canal, la duración y la descripción, pero no la transcripción.
