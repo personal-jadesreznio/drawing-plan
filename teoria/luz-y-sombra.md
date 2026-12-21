@@ -1,6 +1,6 @@
 # Luz y sombra en formas simples
 
-> Estado: ✅ estudiado a fondo · Apareció en: D05, D06 · Última actualización: 2026-12-09
+> Estado: ✅ estudiado a fondo · Apareció en: D05, D06, D07 · Última actualización: 2026-12-21
 
 ## Qué es
 
@@ -76,13 +76,14 @@ En tinta de cómic esto se aplasta a dos valores: la familia de luz en blanco y 
   - **Bien:** el costado derecho de las dos cajas en sombra y el frente y la tapa en luz; las franjas de los cilindros del lado contrario a la luz; la mano izquierda, con su media luna abajo, es la esfera más limpia de la hoja. Y la corrección de D05 aplicada: **las partes que sobresalen tiran sombra** (la caja del cuerpo sobre la parte de arriba de las piernas, la cabeza sobre la tapa del cuerpo).
   - **Los pies, a medias:** el negro de arriba es **la sombra que tira la pantorrilla sobre la esfera**. Está bien pensado: es otra parte que sobresale. Pero esa sombra sale del contacto con el cilindro y va hacia el lado contrario a la luz (abajo a la derecha), así que la parte de arriba a la izquierda de la esfera, que la luz alcanza por el costado del cilindro, queda blanca. Del lado derecho, la sombra proyectada se une con la media luna propia de la esfera y con la sombra del piso: una sola familia.
   - **A ajustar:** la sombra del piso está pegada a los pies (bien), pero no tiene la forma del robot (regla 5) y es tan grande que parece una luz casi al ras del piso, cuando la flecha marca una luz más alta. El primer mapa tenía el brazo derecho entero en sombra y faltaba la sombra de la cabeza; se corrigió antes de entintar.
+- **D07, tres cabezas** (`trofeos/D07-2026-12-11-cabeza-bola-d.jpg` mapa, `-f` final): los planos en sombra salieron bien de entrada, sin corrección, con la misma luz en las tres. Falta la media luna de la bola en la de tres cuartos y en la que mira abajo. Jad se dio cuenta solo de que el cráneo, por ser una esfera, la necesitaba. Va del lado contrario a la luz (abajo a la derecha) y se une con la sombra del costado.
 
 ## Conceptos vecinos
 
 - [Iluminación coherente](iluminacion-coherente.md): elegir una sola luz para todo el dibujo.
 - [Negro selectivo](negro-selectivo.md): qué parte de la sombra se pinta en negro.
 - [Formas 3D básicas](formas-3d.md): la sombra de cada pieza (esfera, caja, cilindro).
-- **La cabeza como volumen:** escalón `B-21`. _(sin página todavía)_
+- [La cabeza como volumen](cabeza-como-volumen.md): una bola con los costados cortados.
 
 ## Fuentes
 

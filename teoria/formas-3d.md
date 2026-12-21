@@ -1,6 +1,6 @@
 # Formas 3D básicas: esfera, caja y cilindro
 
-> Estado: 🟡 versión corta · Apareció en: D05, D06 · Última actualización: 2026-12-09
+> Estado: 🟡 versión corta · Apareció en: D05, D06, D07 · Última actualización: 2026-12-21
 
 ## Qué es
 
@@ -32,12 +32,13 @@ Un **objeto compuesto** es el que está hecho de varias piezas: el robot de D06 
 - **D06, el robot** (`trofeos/D06-2026-12-09-bicho-cajas-b.jpg`):
   - **Bien:** las dos cajas dibujadas de vidrio, mostrando tres caras (frente, tapa y costado derecho), y las esferas como articulaciones entre los cilindros. Las cajas se leen como volumen.
   - **A ajustar:** los pies tienen varias pasadas encima en lugar de una elipse limpia, y todo el robot está de frente y simétrico. El paso siguiente es girar las piezas en el espacio (`B-21`).
+- **D07, tres cabezas** (`trofeos/D07-2026-12-11-cabeza-bola-d.jpg`): la misma pieza, una bola con los costados cortados, girada en tres posiciones. La cruz del corte acompaña el giro en las tres.
 
 ## Conceptos vecinos
 
 - [Luz y sombra en formas simples](luz-y-sombra.md): la sombra que corresponde a cada pieza.
 - **Perspectiva:** cómo se achican las piezas que se alejan. Fase 3. _(sin página todavía)_
-- **La cabeza como volumen:** escalón `B-21`. _(sin página todavía)_
+- [La cabeza como volumen](cabeza-como-volumen.md): una bola con los costados cortados.
 - **Maniquí y construcción de figura:** escalones `B-30` a `B-32`. _(sin página todavía)_
 
 ## Fuentes

@@ -8,19 +8,19 @@
 ## ESTADO ACTUAL
 
 - **Fase:** 1 — Silueta y manchas negras (la Fase 0 cerró con la línea base de la sesión D01)
-- **Sesiones completadas:** 8 — historia: H01, H02 · dibujo: D01, D02, D03, D04, D05, D06
+- **Sesiones completadas:** 9 — historia: H01, H02 · dibujo: D01, D02, D03, D04, D05, D06, D07
 - **Numeración:** dos contadores separados desde 2026-11-26. **D** = dibujo (las DW también cuentan como D, porque dejan foto), **H** = historia. Se usa H y no W para no confundir con los códigos `W-xx` del backlog. La sesión de setup no lleva número
-- **Última sesión:** 2026-12-09 (`B-04`, tipo D, 30 min de práctica)
-- **Concepto más reciente:** Formas 3D básicas en un objeto compuesto (un robot de cajas, cilindros y esferas) con una luz y la sombra en negro plano; más la sombra proyectada que copia la forma del objeto y agrupar sombras
+- **Última sesión:** 2026-12-21 (`B-21`, tipo D, práctica de 30 min; empezó el 2026-12-11 y se terminó el 2026-12-21)
+- **Concepto más reciente:** La cabeza como volumen (método Loomis): bola, costados cortados y mandíbula, en tres posiciones, con una luz y la sombra en negro plano; más las líneas que envuelven la forma y el borde perdido del lado de la luz
 - **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas
-- **Cambio de rumbo (2026-12-03, feedback de Jad):** el bloque gráfico (D02 a D04) se adelantó a las bases. **Ahora va la escalera de bases, en orden** (ver backlog), `B-20` y `B-04` hechos en D05 y D06; **sigue `B-21`** (la cabeza como volumen). Lo gráfico vuelve cuando haya bases: el escalón final es `B-13`, la revancha de Mignola. Las siluetas del elenco real siguen esperando a `W-11`
+- **Cambio de rumbo (2026-12-03, feedback de Jad):** el bloque gráfico (D02 a D04) se adelantó a las bases. **Ahora va la escalera de bases, en orden** (ver backlog), `B-20`, `B-04` y `B-21` hechos en D05, D06 y D07; **sigue `B-30`** (proporciones y maniquí de palitos). Lo gráfico vuelve cuando haya bases: el escalón final es `B-13`, la revancha de Mignola. Las siluetas del elenco real siguen esperando a `W-11`
 - **Biblia:** 443 líneas, secciones 1 a 9 con contenido. Trama, mito de origen, ciclo, clímax coreografiado, sistema de poderes y arcos de los dos protagonistas. Falta el tema, los nombres, los detalles de mundo y el mapa de capítulos
-- **Stats:** rango general **Hierro II** (sin cambio en D06; subió de Hierro III en D05). Ficha completa en [`03-STATS.md`](03-STATS.md)
-- **Trofeos:** 23 fotos de 6 sesiones: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`), los tres negros (`D03-…-a/b`), Mignola (`D04-…-a/b/c/d`), una luz (`D05-…-a/b/c/d/e`) y el robot (`D06-…-a/b/c/d/e/f`)
+- **Stats:** rango general **Hierro II** (sin cambio en D06 ni D07; subió de Hierro III en D05). Ficha completa en [`03-STATS.md`](03-STATS.md)
+- **Trofeos:** 29 fotos de 7 sesiones: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`), los tres negros (`D03-…-a/b`), Mignola (`D04-…-a/b/c/d`), una luz (`D05-…-a/b/c/d/e`), el robot (`D06-…-a/b/c/d/e/f`) y las cabezas (`D07-…-a/b/c/d/e/f`)
 - **Materiales:** completos para Fase 1. Papel (A5 + A4 de 120 g), brush pen, regla recta y Copic 100 Black ✅ — actualizado 2026-09-03
-- **Fuentes vistas:** ninguna hasta D05 (2026-12-09, Jad: "asumí que no vi ningún video"). Vista: **luz y sombra** (Proko, "Go From Flat to Realistic Shading", confirmado el 2026-12-09, en D06). Les falta la fuente a los otros temas ya trabajados: negro selectivo, lenguaje de formas, iluminación coherente, jerarquía visual y formas 3D. Cuando un tema de estos vuelva a una sesión (repaso, base de un escalón), pasar su video o su página. Cuando Jad confirme que la vio, sacarla de esta lista
+- **Fuentes vistas:** ninguna hasta D05 (2026-12-09, Jad: "asumí que no vi ningún video"). Vista: **luz y sombra** (Proko, "Go From Flat to Realistic Shading", confirmado el 2026-12-09, en D06). **Sin confirmar:** la cabeza como volumen (Proko, "How to Draw the Head from Any Angle", el video de D07). Les falta la fuente a los otros temas ya trabajados: negro selectivo, lenguaje de formas, iluminación coherente, jerarquía visual y formas 3D. Cuando un tema de estos vuelva a una sesión (repaso, base de un escalón), pasar su video o su página. Cuando Jad confirme que la vio, sacarla de esta lista
 - **Pendientes abiertos:**
-  - [ ] **Una lámpara para las sesiones de luz:** en D05 usó la linterna del celular. Para la próxima con luz real (`B-21` o cualquier ejercicio de observación), un velador o una lámpara de escritorio que se pueda orientar
+  - [ ] **Una lámpara para las sesiones de luz:** en D05 usó la linterna del celular. Para la próxima con luz real (cualquier ejercicio de observación), un velador o una lámpara de escritorio que se pueda orientar
   - [ ] **Minas para el Sharbo X:** se quedó sin mina el 2026-12-03. El portaminas es casi seguro de 0.5 (puede ser 0.3; revisar el cuerpo). Las minas de repuesto que tiene son 0.7 y no le entran
   - [ ] **Inconsistencia en la biblia:** la tabla de arcos cruzados dice que el grande parte "a los 10 años"; el resto del documento dice 18. Corregir en la próxima sesión de historia
   - [ ] Probar si el brush pen al agua se corre bajo los Copics, y si los 120 g aguantan el marcador (va dentro de `B-02`)
@@ -61,7 +61,7 @@ Pedido de Jad (2026-12-03): empezar por lo simple e ir complejizando, porque le 
 _Luz y sombra_
 1. ~~`B-20` **Una luz, tres formas.**~~ ✅ hecho en la sesión D05. Objetos reales de la mesa con forma de esfera, caja y cilindro (una naranja, un libro, una taza), con una sola luz de costado (velador o linterna del celular). Aprender dónde va la luz, dónde la sombra propia, el terminador y la sombra proyectada. Primero mirando, después resuelto en negro plano. _[M]_
 2. ~~`B-04` **Cajas y cilindros = criaturas, con luz.**~~ ✅ hecho en la sesión D06, con un robot. Un bicho de fantasía armado con formas simples, iluminado de un costado, y las sombras en negro plano. _[M]_
-3. `B-21` **La cabeza como volumen.** La cabeza como esfera más caja, girada en distintas direcciones, y la luz desde cuatro lados distintos. Prepara para `B-05`. _[M]_
+3. ~~`B-21` **La cabeza como volumen.**~~ ✅ hecho en la sesión D07, con una sola luz. Quedó sin hacer la parte de los cuatro lados de luz: se puede sumar en `B-05`. La cabeza como esfera más caja, girada en distintas direcciones, y la luz desde cuatro lados distintos. Prepara para `B-05`. _[M]_
 
 _Figura_
 
@@ -106,6 +106,19 @@ _Línea_
 ---
 
 ## REGISTRO DE SESIONES
+
+### Sesión D07 — 2026-12-11 a 2026-12-21 — La cabeza como bola
+- **Tamaño:** 30 min, práctica. Quedó abierta antes de la tinta y se terminó el 2026-12-21. Tercer escalón de la escalera de bases
+- **Tipo:** D (solo dibujo)
+- **Días desde la anterior:** 2 → continuidad directa
+- **Concepto trabajado:** **La cabeza como volumen** (`B-21`), con el método Loomis: bola, costados cortados, líneas de cejas y nariz, mentón y mandíbula, sin rasgos. Tres posiciones, luz de arriba a la izquierda y sombra en negro plano. Aparecieron en la devolución: la **cara en tercios**, las **líneas que envuelven la forma** (*cross-contour*), el **escorzo**, de dónde sale el cuello y el **borde perdido** del lado de la luz
+- **Hecho:** Calentamiento: ocho círculos de trazo liviano, casi todos de una pasada, varios ovalados o en punta y algunos sin cerrar; líneas de lado a lado que salen del mismo punto y se abren hacia el final. **Construcción:** la que mira abajo salió mejor de entrada (Jad también la eligió). La de frente parecía un casco, por la mandíbula recta y el mentón ancho y corto; en la de tres cuartos, las líneas cruzaban rectas. Jad no entendió la mandíbula explicada con palabras; con un esquema la corrigió, y también curvó las líneas de la de tres cuartos. **Mapa de sombras:** los planos, bien de entrada en las tres. Jad preguntó solo si el cráneo, por ser una esfera, no llevaba también su media luna: sí, abajo a la derecha y unida a la sombra del costado. **Tinta:** cada cabeza con su sombra en una sola mancha; la de tres cuartos es la más sólida. Falta la media luna en esa y en la que mira abajo, donde queda una franja blanca entre el óvalo y el contorno. **Línea:** la consigna pedía línea fina del lado de la luz y Jad hizo lo contrario, dejó ese lado abierto. Funcionó: es un borde perdido, y los tres huecos cuentan la misma luz
+- **Entregable:** `trofeos/D07-2026-12-11-cabeza-bola-a.jpg` (calentamiento), `-b` (construcción, primera versión), `-c` (corregida y con mapa de sombras), `-d` (lo mismo, con la hoja entera), `-e` (en negro plano) y **`-f` (final, con la línea)**
+- **Cómo se sintió:** —
+- **Stats:** ⬆️ Construcción de la cabeza Madera III → Hierro III · Sombra en las formas Bronce II → Bronce I · 🆕 Rotar formas en el espacio Bronce IV (primera evaluación). Ningún pilar cambia. **General: Hierro II, sin cambio**
+- **Notas para la próxima:** Wiki: página nueva `teoria/cabeza-como-volumen.md` (🟡) y D07 agregada en `formas-3d.md`, `luz-y-sombra.md` y `negro-selectivo.md`. Video de la sesión: Proko, "How to Draw the Head from Any Angle"; falta confirmar si lo vio y qué se llevó de la sesión. Siguiente escalón: `B-30` (proporciones y maniquí de palitos). Para llevar: (1) en tres cuartos, el mentón va sobre la línea del centro de la cara, corrido hacia donde mira; (2) unir la sombra al borde con la media luna del cráneo; (3) afinar la línea antes de cortarla. **Para Claude:** se le corrigieron sombras de ojos y nariz que la consigna le había pedido no dibujar, y Jad lo marcó con razón. Corregir sobre lo que se pidió, no sobre lo que uno imagina. Y cuando algo es de construcción, un esquema explica mejor que un párrafo.
+
+---
 
 ### Sesión D06 — 2026-12-09 — Bicho de cajas, una luz
 - **Tamaño:** 30 min, práctica (corta: dibujar primero, nombrar en la devolución). Segundo escalón de la escalera de bases

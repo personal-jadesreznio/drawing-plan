@@ -2,7 +2,7 @@
 
 > La ficha de Jad como dibujante. Mide cuánto sabe hacer, no cuánto se esforzó.
 > Pedido de Jad (2026-12-03): **100% objetivo, no para hacerlo sentir bien.**
-> Se actualiza al cierre de cada sesión de dibujo. Última actualización: 2026-12-09 (D06).
+> Se actualiza al cierre de cada sesión de dibujo. Última actualización: 2026-12-21 (D07).
 
 ---
 
@@ -12,11 +12,11 @@
 
 | Pilar | Rango | Qué lo frena |
 |---|---|---|
-| Mano | **Bronce III** | Las elipses: la mitad todavía con doble contorno al cerrar |
-| Forma y espacio | **Bronce IV** | La perspectiva, y rotar formas sin evaluar |
-| Cuerpo: estructura | **Madera II** | Sin construcción: el cuerpo sale de palitos y contornos |
+| Mano | **Bronce III** | Los círculos y las elipses: varios ovalados, en punta o sin cerrar |
+| Forma y espacio | **Bronce IV** | La perspectiva |
+| Cuerpo: estructura | **Madera II** | La cabeza ya se construye; el cuerpo todavía sale de palitos y contornos |
 | Cuerpo: actuación | **Hierro IV** | Las poses son rígidas y simétricas |
-| Luz y valor | **Bronce II** | Dónde termina una sombra proyectada sobre otra pieza (los pies de D06) y la sombra del piso sin la forma del objeto |
+| Luz y valor | **Bronce II** | La media luna que falta en dos cráneos de D07 y la sombra del piso sin la forma del objeto (D06) |
 | Diseño | **Hierro II** | Se lee, pero la ejecución es tosca |
 | Narrativa visual | **Hierro III** | Solo se evaluó un sub-stat (falta la primera tira) |
 | Acabado | **Bronce IV** | Grafito: rayado con huecos en lugar de tono parejo |
@@ -27,11 +27,11 @@
 
 `—` = todavía no apareció en ningún dibujo. No cuenta para el promedio.
 
-### Mano — Bronce IV
+### Mano — Bronce III
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
 | Trazo seguro | Bronce I | Líneas largas en todos los calentamientos; en D06-a, seis de borde a borde, de una pasada y limpias, sin temblor en las puntas. En D06-f, las aristas de la caja con Multiliner, seguras | Plata: lo mismo dentro de un dibujo, no solo en el calentamiento |
-| Curvas y elipses | Hierro I | D01-a y D05-a: forma de huevo y doble contorno. D06-a: con ghosting, 4 de 9 de una sola vuelta; el resto con la segunda pasada al cerrar, del lado derecho | Levantar el lápiz justo al cerrar la vuelta |
+| Curvas y elipses | Hierro I | D01-a y D05-a: forma de huevo y doble contorno. D06-a: con ghosting, 4 de 9 de una sola vuelta; el resto con la segunda pasada al cerrar, del lado derecho. D07-a: trazo liviano y casi todos de una pasada, pero varios ovalados o en punta y algunos sin cerrar | Levantar el lápiz justo al cerrar la vuelta |
 | Grosor según la presión | Bronce IV | D02-c sin variación → D04-a con huso claro y puntas afinadas | Que la variación aparezca dentro de un dibujo, no solo en el calentamiento |
 | Economía | Bronce II | D05-c y -e: una mancha por objeto; D06-d: todo el costado del robot en una sola mancha. En lápiz sigue el doble contorno (los pies de D06-b) | Una pasada por línea también en lápiz |
 
@@ -40,13 +40,13 @@
 |---|---|---|---|
 | Formas 3D básicas | Bronce II | D05: esfera, caja y cilindro se leen; D06-b: el robot armado con las tres, con las cajas dibujadas de vidrio | Elipses de las puntas coherentes con el punto de vista (`B-21`) |
 | Construcción de objetos | Bronce II | D02-a (la sandalia), D05-d (la taza con asa) | Un objeto que además se vea lindo, no solo correcto (`B-04`) |
-| Rotar formas en el espacio | — | — | `B-21` |
+| Rotar formas en el espacio | Bronce IV | D07-d: la bola con cortes en tres posiciones, con la cruz acompañando el giro. En la primera versión (-b), las líneas de la de tres cuartos cruzaban rectas | Que las líneas envuelvan la forma de entrada, sin corrección |
 | Perspectiva | Hierro III | D05-d: la boca de la taza coherente con verla desde arriba | Fase 3 |
 
 ### Cuerpo: estructura — Madera II
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
-| Construcción de la cabeza | Madera III | D01-b: la cara se lee, pero es plana, de símbolos y sin volumen | `B-21` |
+| Construcción de la cabeza | Hierro III | D01-b: cara plana, de símbolos. D07-d: tres cabezas de Loomis con volumen; la mandíbula necesitó corrección, y el mentón de la de tres cuartos sigue ancho y centrado | Mentón sobre la línea del centro y proporciones bien de entrada (`B-05`) |
 | Construcción del cuerpo | Madera II | D02, D03, D04: figuras armadas con palitos y contornos, sin volúmenes | `B-31` |
 | Proporciones | Madera II | D02, D04: figuras creíbles a ojo, sin medida | `B-30` |
 | Anatomía simplificada | Madera IV | D04-c: "los pectorales parecen tetas", diagnóstico del propio Jad | `B-31` |
@@ -60,10 +60,10 @@
 | Gesto | Madera I | Poses rígidas y frontales; el ángel de D04 ya tiene algo de actitud | Una figura con línea de acción |
 | Pose y lenguaje corporal | Hierro II | D02 (el hombre con los brazos arriba, el nene con el globo), D04 (el ángel agazapado se lee amenazante) | Que la pose se lea sin rigidez |
 
-### Luz y valor — Bronce III
+### Luz y valor — Bronce II
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
-| Sombra en las formas | Bronce II | D05 (la taza) y D06-d, en un objeto inventado: caras de la caja, franjas de los cilindros y la sombra del cuerpo sobre las piernas, bien; en los pies, la sombra de la pantorrilla bien pensada pero tapando también el lado de la luz, y el mapa necesitó dos correcciones | Acertar el mapa de sombras de una, sin corrección (`B-21`) |
+| Sombra en las formas | Bronce I | D05 (la taza) y D06-d, en un objeto inventado: caras de la caja, franjas de los cilindros y la sombra del cuerpo sobre las piernas, bien; en los pies, la sombra de la pantorrilla bien pensada pero tapando también el lado de la luz, y el mapa necesitó dos correcciones. D07-c: los planos de las tres cabezas, bien de entrada; falta la media luna en dos cráneos (-f) | Plata: planos y curvas bien, sin que falte ninguna sombra |
 | Iluminación coherente | Bronce I | D04-c y D05 (dos posiciones de luz, todo coherente); la fruta y la taza en negro ya se ven limpias | Plata: coherente y limpio en un dibujo entero |
 | Negro selectivo | Bronce I | D03-a, D04-d y D05-c: la fruta, con la familia de sombra en una mancha y borde perdido, ya se ve bien; la goma se disolvió | Que no se disuelva ningún objeto de la hoja |
 | Patrón de valores | Bronce II | D05-e y D06-d: frente blanco contra costado negro, el volumen se lee de entrada; en D06 la sombra del piso pesa más que el robot | Que la mancha más grande no le gane a la figura |
@@ -85,7 +85,7 @@
 | Armado y recorrido de la página | — | — | `B-07` |
 | Que se entienda la acción | — | — | `B-07` |
 
-### Acabado — Hierro I
+### Acabado — Bronce IV
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
 | Grafito | Hierro II | D01 y D05-b: varias pasadas por línea y rayado con huecos | Tono parejo y una línea por trazo |
@@ -115,6 +115,14 @@ Solo hitos que se pueden comprobar. Nada por asistir ni por rachas.
 ## HISTORIAL
 
 Cada cambio, con la sesión y la evidencia. Lo más nuevo arriba.
+
+- **2026-12-21 — D07 (la cabeza como bola).** General **Hierro II** (sin cambio: 7,5 de promedio, le falta para Hierro I).
+  - ⬆️ Construcción de la cabeza: Madera III → Hierro III (`D07-…-d`: hay volumen y método, pero la mandíbula necesitó corrección y el mentón de la de tres cuartos sigue fuera de lugar).
+  - 🆕 Rotar formas en el espacio: Bronce IV, primera evaluación (`D07-…-d`: tres posiciones que se entienden; las líneas curvas llegaron después de la corrección).
+  - ⬆️ Sombra en las formas: Bronce II → Bronce I (`D07-…-c`: los planos en sombra, bien de entrada, que es parte del criterio de Plata. No llega a Plata porque falta la media luna en dos cráneos).
+  - Sin cambio: trazo seguro, curvas y elipses (`-a`), economía, iluminación coherente (las tres cabezas comparten la luz, pero el dibujo todavía no es limpio), negro selectivo (borde perdido por decisión propia, con cortes bruscos), patrón de valores, tinta (vetas en el óvalo de la derecha) y grafito (rayado con huecos).
+  - Pilares: ninguno cambia de rango.
+  - Corrección de forma: los títulos de Mano, Luz y valor y Acabado habían quedado con el rango anterior a D06; ahora coinciden con la ficha.
 
 - **2026-12-09 — D06 (bicho de cajas, una luz).** General **Hierro II** (sin cambio: 7,5 de promedio, le falta para Hierro I).
   - ⬆️ Sombra en las formas: Bronce III → Bronce II (Bronce por segunda sesión, ahora en un objeto inventado: `D06-…-d`).
