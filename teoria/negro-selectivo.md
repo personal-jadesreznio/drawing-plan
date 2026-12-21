@@ -1,6 +1,6 @@
 # Negro selectivo (spot blacks)
 
-> Estado: ✅ estudiado a fondo · Apareció en: D03, D04 · Última actualización: 2026-12-09
+> Estado: ✅ estudiado a fondo · Apareció en: D03, D04, D06, D07 · Última actualización: 2026-12-21
 
 ## Qué es
 
@@ -57,6 +57,8 @@ Un **spot black** es una zona de **negro sólido y plano** que el dibujante **de
 - **D05, tres formas en negro** (`trofeos/D05-2026-12-04-una-luz-c.jpg`): la fruta, con la familia de sombra en una sola mancha y borde perdido, se lee entera. La goma y la taza se disolvieron porque la mancha no describía la forma: es el límite del borde perdido.
 
 - **D06, el robot** (`trofeos/D06-2026-12-09-bicho-cajas-d.jpg`): el costado de la cabeza, la sombra que tira sobre el cuerpo, el costado del cuerpo y la parte de arriba de la pierna derecha quedaron en **una sola columna negra**. Es el uso de **agrupar**, el que faltaba en los brazos del ángel de D04. Con el lápiz, la caja se lee como volumen por el blanco del frente contra el negro del costado. **Con el lápiz borrado** (`-e`) se ve el límite del borde perdido: el frente del cuerpo y de la cabeza desaparece, el brazo izquierdo queda flotando sin cuerpo al que pegarse y la columna negra pasa a leerse como una pieza fina y no como el costado de una caja. Del lado de la luz todos los bordes son blanco contra blanco: ahí va la línea fina. **Con la línea** (`-f`): el robot se lee entero otra vez, con la línea solo donde hay blanco contra blanco, la cabeza apoyada sobre la tapa por superposición y líneas cortadas a propósito en brazo, piernas y pies. En las cajas, los cortes salen de los vértices y funcionan. En brazos y piernas quedaron rayitas sueltas, sin anclar, que se leen como ruido. La sombra del piso es la mancha más grande de la hoja y le gana al robot (ver [jerarquía visual](jerarquia-visual.md)).
+
+- **D07, tres cabezas** (`trofeos/D07-2026-12-11-cabeza-bola-f.jpg`): Jad decidió solo dejar **sin línea el lado donde pega la luz**, un borde perdido a propósito. Los tres huecos caen arriba a la izquierda, así que cuentan la misma luz. A ajustar: la línea se corta de golpe donde empieza el hueco, en vez de afinarse, y tiene casi el mismo grosor en todo el recorrido. Mejor más fina cerca de la luz y más gruesa cerca de la sombra (con pincel, porque el Multiliner tiene grosor fijo).
 
 ## Conceptos vecinos
 
