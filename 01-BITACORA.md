@@ -8,18 +8,19 @@
 ## ESTADO ACTUAL
 
 - **Fase:** 1 — Silueta y manchas negras (la Fase 0 cerró con la línea base de la sesión D01)
-- **Sesiones completadas:** 9 — historia: H01, H02 · dibujo: D01, D02, D03, D04, D05, D06, D07
+- **Sesiones completadas:** 10 — historia: H01, H02 · dibujo: D01, D02, D03, D04, D05, D06, D07, D08
 - **Numeración:** dos contadores separados desde 2026-11-26. **D** = dibujo (las DW también cuentan como D, porque dejan foto), **H** = historia. Se usa H y no W para no confundir con los códigos `W-xx` del backlog. La sesión de setup no lleva número
-- **Última sesión:** 2026-12-21 (`B-21`, tipo D, práctica de 30 min; empezó el 2026-12-11 y se terminó el 2026-12-21)
-- **Concepto más reciente:** La cabeza como volumen (método Loomis): bola, costados cortados y mandíbula, en tres posiciones, con una luz y la sombra en negro plano; más las líneas que envuelven la forma y el borde perdido del lado de la luz
+- **Última sesión:** 2026-12-21 (D08, primera mitad de `B-30`, tipo D; planeada como L, cerrada en la pausa). El mismo día se había terminado D07
+- **Concepto más reciente:** Proporciones del cuerpo medidas en cabezas (7 y media) y maniquí de palitos: una figura de frente con regla y otra a ojo
 - **Próximo entregable de fase:** Un dibujo resuelto solo en blanco y negro + una tira de 4 viñetas
-- **Cambio de rumbo (2026-12-03, feedback de Jad):** el bloque gráfico (D02 a D04) se adelantó a las bases. **Ahora va la escalera de bases, en orden** (ver backlog), `B-20`, `B-04` y `B-21` hechos en D05, D06 y D07; **sigue `B-30`** (proporciones y maniquí de palitos). Lo gráfico vuelve cuando haya bases: el escalón final es `B-13`, la revancha de Mignola. Las siluetas del elenco real siguen esperando a `W-11`
+- **Cambio de rumbo (2026-12-03, feedback de Jad):** el bloque gráfico (D02 a D04) se adelantó a las bases. **Ahora va la escalera de bases, en orden** (ver backlog), `B-20`, `B-04` y `B-21` hechos en D05, D06 y D07, y la primera mitad de `B-30` en D08; **sigue la segunda mitad de `B-30`** (las tres poses de palitos). Lo gráfico vuelve cuando haya bases: el escalón final es `B-13`, la revancha de Mignola. Las siluetas del elenco real siguen esperando a `W-11`
 - **Biblia:** 443 líneas, secciones 1 a 9 con contenido. Trama, mito de origen, ciclo, clímax coreografiado, sistema de poderes y arcos de los dos protagonistas. Falta el tema, los nombres, los detalles de mundo y el mapa de capítulos
-- **Stats:** rango general **Hierro II** (sin cambio en D06 ni D07; subió de Hierro III en D05). Ficha completa en [`03-STATS.md`](03-STATS.md)
-- **Trofeos:** 29 fotos de 7 sesiones: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`), los tres negros (`D03-…-a/b`), Mignola (`D04-…-a/b/c/d`), una luz (`D05-…-a/b/c/d/e`), el robot (`D06-…-a/b/c/d/e/f`) y las cabezas (`D07-…-a/b/c/d/e/f`)
+- **Stats:** rango general **Hierro II** (sin cambio en D06, D07 ni D08; subió de Hierro III en D05). Ficha completa en [`03-STATS.md`](03-STATS.md)
+- **Trofeos:** 32 fotos de 8 sesiones: la línea base (`D01-…-a/b/c`), las siluetas (`D02-…-a/b/c`), los tres negros (`D03-…-a/b`), Mignola (`D04-…-a/b/c/d`), una luz (`D05-…-a/b/c/d/e`), el robot (`D06-…-a/b/c/d/e/f`), las cabezas (`D07-…-a/b/c/d/e/f`) y los palitos (`D08-…-a/b/c`)
 - **Materiales:** completos para Fase 1. Papel (A5 + A4 de 120 g), brush pen, regla recta y Copic 100 Black ✅ — actualizado 2026-09-03
-- **Fuentes vistas:** ninguna hasta D05 (2026-12-09, Jad: "asumí que no vi ningún video"). Vista: **luz y sombra** (Proko, "Go From Flat to Realistic Shading", confirmado el 2026-12-09, en D06) y **la cabeza como volumen** (Proko, "How to Draw the Head from Any Angle", confirmado el 2026-12-21, en D07). Les falta la fuente a los otros temas ya trabajados: negro selectivo, lenguaje de formas, iluminación coherente, jerarquía visual y formas 3D. Cuando un tema de estos vuelva a una sesión (repaso, base de un escalón), pasar su video o su página. Cuando Jad confirme que la vio, sacarla de esta lista
+- **Fuentes vistas:** ninguna hasta D05 (2026-12-09, Jad: "asumí que no vi ningún video"). Vista: **luz y sombra** (Proko, "Go From Flat to Realistic Shading", confirmado el 2026-12-09, en D06), **la cabeza como volumen** (Proko, "How to Draw the Head from Any Angle", confirmado el 2026-12-21, en D07) y **proporciones** (Proko, "Human Figure Proportions - Average Figures", en D08). Les falta la fuente a los otros temas ya trabajados: negro selectivo, lenguaje de formas, iluminación coherente, jerarquía visual y formas 3D. Cuando un tema de estos vuelva a una sesión (repaso, base de un escalón), pasar su video o su página. Cuando Jad confirme que la vio, sacarla de esta lista
 - **Pendientes abiertos:**
+  - [ ] **Las tres poses de palitos de D08** (segunda mitad de `B-30`): la consigna está en el backlog
   - [ ] **Una lámpara para las sesiones de luz:** en D05 usó la linterna del celular. Para la próxima con luz real (cualquier ejercicio de observación), un velador o una lámpara de escritorio que se pueda orientar
   - [ ] **Minas para el Sharbo X:** se quedó sin mina el 2026-12-03. El portaminas es casi seguro de 0.5 (puede ser 0.3; revisar el cuerpo). Las minas de repuesto que tiene son 0.7 y no le entran
   - [ ] **Inconsistencia en la biblia:** la tabla de arcos cruzados dice que el grande parte "a los 10 años"; el resto del documento dice 18. Corregir en la próxima sesión de historia
@@ -65,7 +66,10 @@ _Luz y sombra_
 
 _Figura_
 
-4. `B-30` **Proporciones y maniquí de palitos.** Cuántas cabezas mide un cuerpo y dónde caen los hombros, la cadera, las rodillas y los codos. Figuras de palitos en poses de la historia. _[M]_
+4. `B-30` **Proporciones y maniquí de palitos.** 🟡 Primera mitad hecha en la sesión D08 (la figura de frente, con regla y a ojo). **Falta la segunda: tres poses de la historia en palitos.** _[XS o M, unos 30 min]_
+   - **Cómo va:** hoja nueva del A4, apaisada, en tres columnas. Cabeza de 2 cm en las tres; se mide solo la cabeza y el resto se calcula a ojo. Al doblarse, los tramos no cambian de largo. Esquema: [`teoria/esquema-proporciones.png`](teoria/esquema-proporciones.png)
+   - **Izquierda:** el grande sentado en el trono, de perfil. **Centro:** el grande de frente, piernas abiertas, con su arma en una mano y la del mentor en la otra. **Derecha:** el chico corriendo de perfil hacia la torre
+   - **Para cuidar:** los codos y las rodillas, que a ojo le quedan altos (ver D08)
 5. `B-31` **Maniquí de volúmenes: el torso.** Tórax y pelvis como dos masas, brazos y piernas como cilindros. El pecho como **placa**: el arreglo de los pectorales que "parecen tetas" (D04). _[M]_
 6. `B-32` **Maniquí con luz.** Juntar las dos escaleras: una figura de volúmenes con una sola luz, sombras en negro plano. _[M]_
 7. `B-13` **Revancha Mignola.** El mismo ángel de D04, ahora construido sobre un maniquí y con la luz razonada. Comparar con `D04-…-c` y `-d`. _[M]_
@@ -106,6 +110,19 @@ _Línea_
 ---
 
 ## REGISTRO DE SESIONES
+
+### Sesión D08 — 2026-12-21 — El cuerpo en palitos
+- **Tamaño:** M. Planeada como L (90 min) con corte posible en la pausa; Jad cerró ahí
+- **Tipo:** D (solo dibujo)
+- **Días desde la anterior:** 0 → continuidad directa (D07 se terminó el mismo día)
+- **Concepto trabajado:** **Proporciones de la figura** (`B-30`, primera mitad): el cuerpo medido en cabezas, 7 y media, y el **maniquí de palitos** con sus articulaciones. De frente, primero con regla y después a ojo
+- **Hecho:** Calentamiento: puntos unidos con rectas, como una constelación, y óvalos del tamaño de una cabeza. Las rectas, firmes, dos algo curvas; los óvalos, casi todos redondos o inclinados, varios con doble vuelta. **Figura con regla** (15 cm, cabeza de 2 cm): las medidas, bien; agrandó las manos después de la corrección. **Figura a ojo, al lado:** el mentón y las muñecas cayeron en su lugar y la cabeza insinúa la mandíbula. Jad había puesto la cadera más arriba y la corrigió solo. Medida sobre la foto (aproximado, en cm): hombros 2,3 en vez de 2,7; codos 4,5 en vez de 5,5; cadera 6,4 en vez de 7; rodillas 10 en vez de 11; tobillos 13,9 en vez de 14,5. **El patrón: sube las articulaciones**, y por eso el antebrazo le queda más largo que el brazo y la pantorrilla más larga que el muslo. Usó el A5 en vez del A4 que pedía la consigna, y entró bien
+- **Entregable:** `trofeos/D08-2026-12-21-palitos-a.jpg` (calentamiento), `-b` (figura con regla) y **`-c` (las dos figuras, con regla y a ojo)**
+- **Cómo se sintió:** —
+- **Stats:** ⬆️ Proporciones Madera II → Hierro III. Pilar Cuerpo: estructura Madera II → Madera I. **General: Hierro II, sin cambio**
+- **Notas para la próxima:** Wiki: página nueva `teoria/proporciones-figura.md` (🟡), con el esquema de medidas. Vio el video de la sesión (Proko, "Human Figure Proportions - Average Figures"). **Siguiente: las tres poses de palitos**, que quedaron sin hacer (consigna completa en `B-30`); después, `B-31`. Para llevar: (1) el codo cae a la altura de la cintura, un poco arriba del ombligo; (2) la rodilla va a mitad de camino entre la cadera y el piso: ubicar primero esos dos y partir al medio; (3) apoyar los pies en la línea del piso.
+
+---
 
 ### Sesión D07 — 2026-12-11 a 2026-12-21 — La cabeza como bola
 - **Tamaño:** 30 min, práctica. Quedó abierta antes de la tinta y se terminó el 2026-12-21. Tercer escalón de la escalera de bases

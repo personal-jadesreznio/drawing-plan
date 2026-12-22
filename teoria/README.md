@@ -20,7 +20,8 @@ Todo lo que se va aprendiendo de dibujo y cómic, explicado para poder repasarlo
 | [Luz y sombra en formas simples](luz-y-sombra.md) (terminador, sombra propia, sombra proyectada, familia de sombra) | ✅ estudiado a fondo | D05, D06, D07 |
 | [Formas 3D básicas](formas-3d.md) (esfera, caja, cilindro; dibujar a través) | 🟡 versión corta | D05, D06, D07 |
 | [La cabeza como volumen](cabeza-como-volumen.md) (método Loomis, líneas que envuelven la forma, escorzo) | 🟡 versión corta | D07 |
-| Maniquí y construcción de figura (incluye el pecho como placa) | ⬜ por explicar | D04 (pectorales), escalones `B-30` a `B-32` |
+| [Proporciones de la figura](proporciones-figura.md) (medir en cabezas, maniquí de palitos) | 🟡 versión corta | D08 |
+| Maniquí y construcción de figura (incluye el pecho como placa) | ⬜ por explicar | D04 (pectorales), escalones `B-31` y `B-32` |
 
 **Estados:**
 - ⬜ **Por explicar:** apareció en una sesión, pero todavía no tiene página.
