@@ -2,7 +2,7 @@
 
 > La ficha de Jad como dibujante. Mide cuánto sabe hacer, no cuánto se esforzó.
 > Pedido de Jad (2026-12-03): **100% objetivo, no para hacerlo sentir bien.**
-> Se actualiza al cierre de cada sesión de dibujo. Última actualización: 2026-12-21 (D07).
+> Se actualiza al cierre de cada sesión de dibujo. Última actualización: 2026-12-21 (D08).
 
 ---
 
@@ -14,7 +14,7 @@
 |---|---|---|
 | Mano | **Bronce III** | Los círculos y las elipses: varios ovalados, en punta o sin cerrar |
 | Forma y espacio | **Bronce IV** | La perspectiva |
-| Cuerpo: estructura | **Madera II** | La cabeza ya se construye; el cuerpo todavía sale de palitos y contornos |
+| Cuerpo: estructura | **Madera I** | La cabeza se construye y el cuerpo ya se mide, pero todavía no tiene volumen |
 | Cuerpo: actuación | **Hierro IV** | Las poses son rígidas y simétricas |
 | Luz y valor | **Bronce II** | La media luna que falta en dos cráneos de D07 y la sombra del piso sin la forma del objeto (D06) |
 | Diseño | **Hierro II** | Se lee, pero la ejecución es tosca |
@@ -43,12 +43,12 @@
 | Rotar formas en el espacio | Bronce IV | D07-d: la bola con cortes en tres posiciones, con la cruz acompañando el giro. En la primera versión (-b), las líneas de la de tres cuartos cruzaban rectas | Que las líneas envuelvan la forma de entrada, sin corrección |
 | Perspectiva | Hierro III | D05-d: la boca de la taza coherente con verla desde arriba | Fase 3 |
 
-### Cuerpo: estructura — Madera II
+### Cuerpo: estructura — Madera I
 | Sub-stat | Rango | Evidencia | Para subir |
 |---|---|---|---|
 | Construcción de la cabeza | Hierro III | D01-b: cara plana, de símbolos. D07-d: tres cabezas de Loomis con volumen; la mandíbula necesitó corrección, y el mentón de la de tres cuartos sigue ancho y centrado | Mentón sobre la línea del centro y proporciones bien de entrada (`B-05`) |
 | Construcción del cuerpo | Madera II | D02, D03, D04: figuras armadas con palitos y contornos, sin volúmenes | `B-31` |
-| Proporciones | Madera II | D02, D04: figuras creíbles a ojo, sin medida | `B-30` |
+| Proporciones | Hierro III | D02, D04: figuras creíbles a ojo, sin medida. D08-c: con regla, bien; a ojo, la cabeza y las muñecas en su lugar, pero codos y rodillas 1 cm más arriba en una figura de 15 | Codos y rodillas en su lugar a ojo, también en pose (las tres poses de `B-30`) |
 | Anatomía simplificada | Madera IV | D04-c: "los pectorales parecen tetas", diagnóstico del propio Jad | `B-31` |
 | Manos | Hierro III | D01-b: la mano propia, observada; se lee, con dedos tubulares y largos | Fase 2 |
 
@@ -115,6 +115,11 @@ Solo hitos que se pueden comprobar. Nada por asistir ni por rachas.
 ## HISTORIAL
 
 Cada cambio, con la sesión y la evidencia. Lo más nuevo arriba.
+
+- **2026-12-21 — D08 (el cuerpo en palitos).** General **Hierro II** (sin cambio: 7,6 de promedio, le falta para Hierro I).
+  - ⬆️ Proporciones: Madera II → Hierro III (`D08-…-c`: aplica la medida en cabezas cuando se pide y la figura a ojo se lee con claridad. No llega a Bronce porque todas las articulaciones de esa figura suben, salvo las muñecas, y el antebrazo y la pantorrilla quedan más largos que el brazo y el muslo).
+  - Sin cambio: construcción del cuerpo (son palitos, todavía sin volúmenes), manos (un mitón simple), trazo seguro y curvas y elipses (`-a`: rectas firmes, óvalos con doble vuelta). La pose de frente era la consigna, así que no se evalúa gesto.
+  - Pilares: Cuerpo: estructura Madera II → Madera I.
 
 - **2026-12-21 — D07 (la cabeza como bola).** General **Hierro II** (sin cambio: 7,5 de promedio, le falta para Hierro I).
   - ⬆️ Construcción de la cabeza: Madera III → Hierro III (`D07-…-d`: hay volumen y método, pero la mandíbula necesitó corrección y el mentón de la de tres cuartos sigue fuera de lugar).
